@@ -1,0 +1,57 @@
+# バトルネーションズ（Battle Nations）日本語攻略Wiki
+
+> Battle Nations（Madrona Games）の非公式の日本語攻略Wiki。ユニット・建物・ミッション・敵・ボスの数値は、Steam 版のゲーム本体の設定データから読み出した値（データの時点：2026-12-02）。名前はゲーム内の日本語表記。
+
+- 非公式のファンサイトで、Madrona Games とは関係ありません。
+- 数値はゲームのデータが正。英語のデータベース bn-db と違う値は、各ユニットのページの出典欄に両方を載せています。
+- データにない値は推測で埋めず「未確認」と表示しています。
+- ゲームのアップデートのあと、まだ反映していない値があることがあります。各ページの「データの時点」を見てください。
+
+## 主なページ
+
+- [ユニット一覧](https://nakayama342.github.io/units/)：プレイヤーのユニット全281体のHP・ダメージ・解放レベル
+- [ユニット耐性一覧](https://nakayama342.github.io/units/resistances/)：全ユニットの攻撃の種類ごとの受けるダメージの割合
+- [弱点・相性](https://nakayama342.github.io/matchup/)：ユニットごとの弱点と、弱点を突けるユニット
+- [建物一覧](https://nakayama342.github.io/buildings/)：全222棟の建設費用・建てられるレベル・役割
+- [ミッション一覧](https://nakayama342.github.io/missions/)：全1134件の目標・報酬・敵の編成（出るレベルの順）
+- [ミッションツリー](https://nakayama342.github.io/missions/tree/)：ミッションの出る順番とつながり
+- [敵ユニット一覧](https://nakayama342.github.io/enemies/)：ミッションに出てくる敵の体力・弱点・出てくるミッション（性能のページは447体）
+- [ボス攻略](https://nakayama342.github.io/boss/)：ストーリーのボス5種の装甲・攻撃・効くユニット
+- [ボスストライクの報酬](https://nakayama342.github.io/bosses/)
+- [レベル別の解放一覧](https://nakayama342.github.io/levels/)：レベルごとの必要経験値・報酬・解放されるユニットと建物
+- [領土拡張](https://nakayama342.github.io/land/)
+- [ゴールドと経験値の稼ぎ方・資源の加工](https://nakayama342.github.io/earn/)
+- [昇級コスト計算機](https://nakayama342.github.io/calc/)
+- [ユニットの比較](https://nakayama342.github.io/compare/)
+- [イベント・シーズン（ランク戦・ボスストライクのルール）](https://nakayama342.github.io/events/)
+
+## はじめての人へ
+
+- [はじめての人・戻ってきた人へ](https://nakayama342.github.io/start/)
+- [ダウンロードと遊び方](https://nakayama342.github.io/download/)：配信先と動作環境
+- [よくある質問](https://nakayama342.github.io/faq/)
+- [用語の説明](https://nakayama342.github.io/guide/)
+
+## 新しい情報
+
+- [ニュース](https://nakayama342.github.io/news/)：公式のお知らせ・パッチノートの日本語のまとめ（変更点をゲームのデータと照合）
+- [v4.21.2：戦闘の通信の改善と、襲撃・ランク戦などの不具合の修正](https://nakayama342.github.io/news/v4-21-2/)：2026-12-03
+- [v4.21.1：NPC の襲撃が新しい仕組みに、プラズマのユニット・ファランクス戦車・女王の戦士蜘蛛蜂の調整、蜘蛛蜂の卵は倒さなくてよく](https://nakayama342.github.io/news/v4-21-1/)：2026-11-30
+- [v4.21.0：レベル70、デコレーションの効果が有効に、メンテナンスの予告、季節のユニットに期限の表示](https://nakayama342.github.io/news/v4-21-0/)：2026-11-26
+- [v4.20.1：ランク戦は自分のレベルで解放されるユニットだけ、PvP の止まる不具合の修正](https://nakayama342.github.io/news/v4-20-1/)：2026-11-18
+- [開発ブログ「Imperial Broadcast」11月号：ランク戦シーズン2・プロモユニット・ボスストライクなど](https://nakayama342.github.io/news/imperial-broadcast-2026-11/)：2026-11-13
+- [更新履歴](https://nakayama342.github.io/updates/)
+- [海外の動き](https://nakayama342.github.io/community/)・[動画まとめ](https://nakayama342.github.io/videos/)
+
+## ページの URL の形
+
+- ユニット：https://nakayama342.github.io/units/<番号>/（ランク別のステータス・攻撃と攻撃範囲・耐性・訓練と昇級の費用）
+- 弱点・相性：https://nakayama342.github.io/matchup/<番号>/
+- 建物：https://nakayama342.github.io/buildings/<名前>/
+- ミッション：https://nakayama342.github.io/missions/<番号>/
+- 敵ユニット：https://nakayama342.github.io/enemies/<ゲームの番号>/
+- 全ページの一覧：https://nakayama342.github.io/sitemap.xml
+
+## Optional
+
+- [このサイトについて](https://nakayama342.github.io/about/)：データの出どころ・運営の方針
