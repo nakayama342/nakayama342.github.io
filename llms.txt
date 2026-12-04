@@ -11,6 +11,7 @@
 
 - [ユニット一覧](https://nakayama342.github.io/units/)：プレイヤーのユニット全281体のHP・ダメージ・解放レベル
 - [ユニット耐性一覧](https://nakayama342.github.io/units/resistances/)：全ユニットの攻撃の種類ごとの受けるダメージの割合
+- [状態異常一覧](https://nakayama342.github.io/status-effects/)：気絶・冷凍・火炎・毒などを付ける攻撃の確率とターン数、効かないユニット・敵
 - [弱点・相性](https://nakayama342.github.io/matchup/)：ユニットごとの弱点と、弱点を突けるユニット
 - [建物一覧](https://nakayama342.github.io/buildings/)：全222棟の建設費用・建てられるレベル・役割
 - [ミッション一覧](https://nakayama342.github.io/missions/)：全1134件の目標・報酬・敵の編成（出るレベルの順）
