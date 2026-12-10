@@ -23,6 +23,7 @@
 - [レベル別の解放一覧](https://nakayama342.github.io/levels/)：レベルごとの必要経験値・報酬・解放されるユニットと建物
 - [領土拡張](https://nakayama342.github.io/land/)
 - [ゴールドと経験値の稼ぎ方・資源の加工](https://nakayama342.github.io/earn/)
+- [資源一覧](https://nakayama342.github.io/resources/)：資源ごとの生産する建物・品物・ミッションとボスストライクの報酬と、建設・ユニットに使う量
 - [昇級コスト計算機](https://nakayama342.github.io/calc/)
 - [ユニットの比較](https://nakayama342.github.io/compare/)
 - [イベント・シーズン（ランク戦・ボスストライクのルール）](https://nakayama342.github.io/events/)
