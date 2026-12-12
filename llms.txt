@@ -38,11 +38,11 @@
 ## 新しい情報
 
 - [ニュース](https://nakayama342.github.io/news/)：公式のお知らせ・パッチノートの日本語のまとめ（変更点をゲームのデータと照合）
+- [v4.21.4：ホリデーのミッション（期間限定）、襲撃の表示、不具合の修正](https://nakayama342.github.io/news/v4-21-4/)：2026-12-11
 - [v4.21.2：戦闘の通信の改善と、襲撃・ランク戦などの不具合の修正](https://nakayama342.github.io/news/v4-21-2/)：2026-12-03
 - [v4.21.1：NPC の襲撃が新しい仕組みに、プラズマのユニット・ファランクス戦車・女王の戦士蜘蛛蜂の調整、蜘蛛蜂の卵は倒さなくてよく](https://nakayama342.github.io/news/v4-21-1/)：2026-11-30
 - [v4.21.0：レベル70、デコレーションの効果が有効に、メンテナンスの予告、季節のユニットに期限の表示](https://nakayama342.github.io/news/v4-21-0/)：2026-11-26
 - [v4.20.1：ランク戦は自分のレベルで解放されるユニットだけ、PvP の止まる不具合の修正](https://nakayama342.github.io/news/v4-20-1/)：2026-11-18
-- [開発ブログ「Imperial Broadcast」11月号：ランク戦シーズン2・プロモユニット・ボスストライクなど](https://nakayama342.github.io/news/imperial-broadcast-2026-11/)：2026-11-13
 - [更新履歴](https://nakayama342.github.io/updates/)
 - [海外の動き](https://nakayama342.github.io/community/)・[動画まとめ](https://nakayama342.github.io/videos/)
 
