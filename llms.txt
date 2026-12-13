@@ -1,6 +1,6 @@
 # バトルネーションズ（Battle Nations）日本語攻略Wiki
 
-> Battle Nations（Madrona Games）の非公式の日本語攻略Wiki。ユニット・建物・ミッション・敵・ボスの数値は、Steam 版のゲーム本体の設定データから読み出した値（データの時点：2026-12-02）。名前はゲーム内の日本語表記。
+> Battle Nations（Madrona Games）の非公式の日本語攻略Wiki。ユニット・建物・ミッション・敵・ボスの数値は、Steam 版のゲーム本体の設定データから読み出した値（データの時点：2026-12-13）。名前はゲーム内の日本語表記。
 
 - 非公式のファンサイトで、Madrona Games とは関係ありません。
 - 数値はゲームのデータが正。英語のデータベース bn-db と違う値は、各ユニットのページの出典欄に両方を載せています。
@@ -14,7 +14,7 @@
 - [ユニットの入手方法](https://nakayama342.github.io/units/obtain/)：建物で訓練・ミッションの報酬・ボスストライクの報酬のどれで手に入るか
 - [状態異常一覧](https://nakayama342.github.io/status-effects/)：気絶・冷凍・火炎・毒などを付ける攻撃の確率とターン数、効かないユニット・敵
 - [弱点・相性](https://nakayama342.github.io/matchup/)：ユニットごとの弱点と、弱点を突けるユニット
-- [建物一覧](https://nakayama342.github.io/buildings/)：全222棟の建設費用・建てられるレベル・役割
+- [建物一覧](https://nakayama342.github.io/buildings/)：全223棟の建設費用・建てられるレベル・役割
 - [ミッション一覧](https://nakayama342.github.io/missions/)：全1134件の目標・報酬・敵の編成（出るレベルの順）
 - [ミッションツリー](https://nakayama342.github.io/missions/tree/)：ミッションの出る順番とつながり
 - [敵ユニット一覧](https://nakayama342.github.io/enemies/)：ミッションに出てくる敵の体力・弱点・出てくるミッション（性能のページは447体）
