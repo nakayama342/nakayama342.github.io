@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/artificial-pond/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：人工池（Artificial Pond）
 
 ゲーム内の説明：この貧困の砂漠の地の人たちに、あなたが世界で裕福な1%の人種である事を見せびらかすにはもってこいの物です。

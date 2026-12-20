@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/tall-hedge/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：のっぽの垣根（Tall Hedge）
 
 ゲーム内の説明：+4%ゴールドと経験値

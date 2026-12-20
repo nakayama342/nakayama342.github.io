@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/large-warehouse/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：大きな倉庫（Large Warehouse）
 
 ゲーム内の説明：各資源を1500ユニットずつ収納できます。少ない人数でこれだけ管理できる秘訣は、労働基準と安全対策の徹底無視！

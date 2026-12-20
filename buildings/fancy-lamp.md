@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/fancy-lamp/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：豪華な街灯（Fancy Lamp）
 
 ゲーム内の説明：+10%ゴールド

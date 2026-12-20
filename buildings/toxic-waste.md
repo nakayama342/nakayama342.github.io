@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/toxic-waste/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：有毒廃棄物（Toxic Waste）
 
 ゲーム内の説明：住宅の近くに設置すると、税金徴収率減少

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/ramsey-s-workout-emporium/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ラムジーのフィットネスセンター（Ramsey's Workout Emporium）
 
 ゲーム内の説明：ラムジーは、戦車を乗り回し、銃弾をその身に受け、腕相撲の試合で少なくとも500回は勝利している。それに比べてお前はどうだ... 何も成し遂げてない。さあ、体を鍛えて来い。

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/uniform-factory/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：制服工場（Uniform Factory）
 
 ゲーム内の説明：グレードアップしてゴールド報酬アップ！

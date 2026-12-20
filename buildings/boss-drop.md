@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）のボスストライクの報酬の枠。
 
 - ページ：https://nakayama342.github.io/buildings/boss-drop/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ボスのドロップ（Boss Drop）
 
 ボスのドロップとして扱われるユニットは8体です。

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/breadfruit-orchard/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：パンノキ農園（Breadfruit Orchard）
 
 ゲーム内の説明：「パン生地に数ヶ月もかかり、その後にまだ焼く作業が残ってる」ような物がパンノキです。

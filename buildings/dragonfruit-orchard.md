@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/dragonfruit-orchard/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ドラゴンフルーツ農園（Dragonfruit Orchard）
 
 ゲーム内の説明：梨とキウィのハーフの様な食感と味で、食べた人のやる気をなくさせるのがドラゴンフルーツです。

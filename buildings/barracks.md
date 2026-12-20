@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/barracks/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：訓練所（Barracks）
 
 ゲーム内の説明：グレードアップで新しい兵のロックを解除。そして訓練費用と時間も削減！

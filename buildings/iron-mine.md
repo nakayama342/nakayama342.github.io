@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/iron-mine/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：鉄鉱山（Iron Mine）
 
 ゲーム内の説明：グレードアップして鉄の発掘量アップ！

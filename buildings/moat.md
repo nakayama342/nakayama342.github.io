@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/moat/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：堀（Moat）
 
 ゲーム内の説明：+4%ゴールド、+4%経験値

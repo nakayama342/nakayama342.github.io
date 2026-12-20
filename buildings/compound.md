@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/compound/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：城塞（Compound）
 
 ゲーム内の説明：グレードアップして経験値と税金徴収アップ！

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/small-warehouse/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：小さな倉庫（Small Warehouse）
 
 ゲーム内の説明：各資源を500ユニットずつ収納できます。建設したら、あとは運搬業者に任せて、リラックス！

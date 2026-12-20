@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/lightning-tower/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：雷の塔（Lightning Tower）
 
 ゲーム内の説明：神様になれるチャンスです。雷神様なんてどうですか？雷を操れるなんて素敵でしょ？

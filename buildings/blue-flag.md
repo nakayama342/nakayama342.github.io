@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/blue-flag/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：青い旗（Blue Flag）
 
 ゲーム内の説明：標準サイズのポール。新しく改良された青い旗がついてきます。

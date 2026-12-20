@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/chemical-weapons-lab/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：化学兵器ラボ（Chemical Weapons Lab）
 
 ゲーム内の説明：このラボで一番の危険を被るのは？このラボで作り出される物の標的になる人？それともここで研究をする人？どっちとも言えません。

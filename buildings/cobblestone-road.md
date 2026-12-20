@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/cobblestone-road/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：石畳（Cobblestone Road）
 
 ゲーム内の説明：ショップ・農場・住宅で+4%のゴールドと+6%の経験値ボーナス。

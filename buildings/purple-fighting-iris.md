@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/purple-fighting-iris/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：あやめ（Purple Fighting Iris）
 
 ゲーム内の説明：+8% 税金徴収率

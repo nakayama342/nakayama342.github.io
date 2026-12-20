@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/chemical-sprinkler/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：毒スプリンクラー（Chemical Sprinkler）
 
 ゲーム内の説明：このスプリンクラーがどうやって侵入者だけに毒を吹きかけて、ここの人たちが大丈夫かですって？技術は発達したんです。あまり考えすぎない方がいいですよ。

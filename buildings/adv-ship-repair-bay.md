@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/adv-ship-repair-bay/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ハイテク船修理ドック（Adv. Ship Repair Bay）
 
 ゲーム内の説明：グレードアップして修理費と修理時間を削減し、順番待ちを増やそう！

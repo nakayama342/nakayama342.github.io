@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/ancient-artifact/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：古代人工遺跡（Ancient Artifact）
 
 ゲーム内の説明：科学の進歩というのは恐ろしいものです。新品の古代の遺跡を作り出せるんですから。

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）のボスストライクの報酬の枠。
 
 - ページ：https://nakayama342.github.io/buildings/boss-strike-reward/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ボスストライク報酬（Boss Strike Reward）
 
 ボスストライク報酬として扱われるユニットは33体です。

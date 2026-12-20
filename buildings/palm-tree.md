@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/palm-tree/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ヤシの木（Palm Tree）
 
 ゲーム内の説明：この北の果てでヤシの木を育てようというバ。。。チャレンジャーはあなた？

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/tranquil-pond/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：穏やかな池（Tranquil Pond）
 
 ゲーム内の説明：この不毛の地に水？何と贅沢な！

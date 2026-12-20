@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/ramsey-s-bbq/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ラムジーのバーベキュー（Ramsey's BBQ）
 
 ゲーム内の説明：グレードアップしてゴールド報酬アップ！

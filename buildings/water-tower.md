@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/water-tower/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：給水塔（Water Tower）
 
 ゲーム内の説明：+15% 農作物の近くに設置すると、経験値が増加

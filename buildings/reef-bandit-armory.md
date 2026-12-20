@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/reef-bandit-armory/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：礁賊兵器工房（Reef Bandit Armory）
 
 ゲーム内の説明：礁賊たちのユニークな兵器の数々はここで製作されます。

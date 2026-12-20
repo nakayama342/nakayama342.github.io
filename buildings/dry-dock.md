@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/dry-dock/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：乾ドック（Dry Dock）
 
 ゲーム内の説明：グレードアップで新しい船をアンロック。製造費用と時間も削減！

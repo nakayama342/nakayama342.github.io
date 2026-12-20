@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/suburban-house/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：住宅街の住宅（Suburban House）
 
 ゲーム内の説明：グレードアップして経験値と税金徴収アップ！

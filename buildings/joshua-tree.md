@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/joshua-tree/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：リュウゼツラン（Joshua Tree）
 
 ゲーム内の説明：漢字で書くと「竜舌蘭」。竜でもなければ、ランでもない。もしかしたら舌かも?

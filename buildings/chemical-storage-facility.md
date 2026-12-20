@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/chemical-storage-facility/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：化学物質格納庫（Chemical Storage Facility）
 
 ゲーム内の説明：鉄筋コンクリートの壁で覆われ、最高のセキュリティーで管理されているこの建物は、中に金や宝石でも入ってると思えば大間違い。危険物資がいっぱい！

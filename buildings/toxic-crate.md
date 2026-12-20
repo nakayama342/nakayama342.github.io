@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/toxic-crate/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：毒の箱（Toxic Crate）
 
 ゲーム内の説明：住宅の近くに設置すると、税金徴収率が減少

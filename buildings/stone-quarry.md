@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/stone-quarry/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：石切場（Stone Quarry）
 
 ゲーム内の説明：グレードアップして石の発掘量アップ！

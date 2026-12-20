@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/flame-turret/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：火炎砲塔（Flame Turret）
 
 ゲーム内の説明：皇帝が直々に注文をされた火炎タレット。しばしば兵士達が暖をとる姿が見受けられる。

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/coal-powerplant/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：石炭発電所（Coal Powerplant）
 
 ゲーム内の説明：この発電所のいいところは、発電所の作り出す真っ黒な煙を吸わない様に、息をしなければいけないこと。

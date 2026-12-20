@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/iron-smelter/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：製錬所（Iron Smelter）
 
 ゲーム内の説明：+20% 鉄発掘率

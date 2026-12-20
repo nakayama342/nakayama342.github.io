@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/rustic-fountain/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：さびた噴水（Rustic Fountain）
 
 ゲーム内の説明：+15%ゴールド

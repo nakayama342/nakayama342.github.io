@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/salvaged-ancient-tech/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：再利用された古代の技術（Salvaged Ancient Tech）
 
 ゲーム内の説明：実験X17を倒した褒美にこのさびたおぞましいトロフィーを持って帰りましょう。レイダー達のドクロとは違いますが、あなたの力を証明する物になること間違いなし。

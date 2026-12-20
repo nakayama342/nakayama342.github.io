@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/weapons-factory/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：武器工場（Weapons Factory）
 
 ゲーム内の説明：武器工場があれば、強力な武器が作れ、強力な兵士を生み出せます。案ずるより産むが易し。

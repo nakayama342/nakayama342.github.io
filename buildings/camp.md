@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/camp/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：キャンプ（Camp）
 
 ゲーム内の説明：グレードアップして税金徴収アップ！

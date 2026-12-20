@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/arrow-sign/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：矢印サイン（Arrow Sign）
 
 ゲーム内の説明：この矢印で味方を正しい方向に導き、敵を誘き寄せて奇襲をかけてやりましょう。

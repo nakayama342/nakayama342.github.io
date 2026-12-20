@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/animal-trainer/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：動物訓練所（Animal Trainer）
 
 ゲーム内の説明：動物は食べるだけではありません。訓練すればイルカの様に芸もします。ただイルカは海の動物なので地上では使えませんが。

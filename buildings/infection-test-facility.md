@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/infection-test-facility/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：感染実験所（Infection Test Facility）
 
 ゲーム内の説明：病気、思考などの代替治療を施す感染実験所。取り扱いに注意しないと、大変な事に。

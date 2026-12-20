@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/struggle/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前："もがき"（"Struggle"）
 
 ゲーム内の説明：+25%ゴールド

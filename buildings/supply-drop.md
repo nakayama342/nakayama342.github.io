@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/supply-drop/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：補給基地（Supply Drop）
 
 ゲーム内の説明：補給基地は、首都から最高令部が物資を配給する場所。ただ、配給回数が増えてくれればいいのに。

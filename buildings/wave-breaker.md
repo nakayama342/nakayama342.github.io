@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/wave-breaker/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：消波ブロック（Wave Breaker）
 
 ゲーム内の説明：海岸沿いに住んでる人にはおなじみのアレ。

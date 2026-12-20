@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/oil-barrels/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ドラム缶（Oil Barrels）
 
 ゲーム内の説明：地面から石油がとれるようになったら、こうすれば見せびらかせますよ。

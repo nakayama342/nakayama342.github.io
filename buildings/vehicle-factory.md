@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/vehicle-factory/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：車両工場（Vehicle Factory）
 
 ゲーム内の説明：グレードアップして新しい車両のロックを解除。そして建設費用も削減！

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/adv-concrete-plant/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ハイテクコンクリ工場（Adv. Concrete Plant）
 
 ゲーム内の説明：グレードアップしてコンクリートの生産量アップ！

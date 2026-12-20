@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/paved-road/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：舗装路（Paved Road）（Paved Road）
 
 ゲーム内の説明：ショップ・農場で+6%の経験値ボーナス。

@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/frontier-recruitment-hq/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：開拓地職業安定所（Frontier Recruitment HQ）
 
 ゲーム内の説明：ただビール！

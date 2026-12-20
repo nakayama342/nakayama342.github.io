@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/red-cargo-crate/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：赤いコンテナ（Red Cargo Crate）
 
 ゲーム内の説明：+6%経験値

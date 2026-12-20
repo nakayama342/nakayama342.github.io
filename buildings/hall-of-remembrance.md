@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/hall-of-remembrance/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：追憶の記念会館（Hall of Remembrance）
 
 ゲーム内の説明：伝統さ。毎年追憶の記念会館が建てられて、献酒される。戦った敵と、勝った友人や負けた者たちを思い出す。そして酒を飲んで忘れるのさ。

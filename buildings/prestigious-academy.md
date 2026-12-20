@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/prestigious-academy/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：名声アカデミー（Prestigious Academy）
 
 ゲーム内の説明：名声スターを使って、ここで訓練すれば、強力な武器、スキル、白い歯と爽やかな息を持った特別な兵に育ちます。

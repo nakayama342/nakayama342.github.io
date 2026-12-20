@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/advanced-plasma-refinery/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ハイテクプラズマ精製所（Advanced Plasma Refinery）
 
 ゲーム内の説明：短時間でより多くのプラズマを精製するのは簡単だ。物理の法則を極限まで曲げ、万物の物理的完全性を深刻な危機に陥れればいい。

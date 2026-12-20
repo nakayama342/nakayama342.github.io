@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/emperor-statue/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：皇帝の像（Emperor Statue）
 
 ゲーム内の説明：皇帝陛下がここにいてくだされば、我々に逆らう者などいないのに。注: 実際に陛下が体を張って守ってくれるわけでは無い。

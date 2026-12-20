@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/golden-flowers-of-war/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：金色の花（Golden Flowers of War）
 
 ゲーム内の説明：+8% 税金徴収率

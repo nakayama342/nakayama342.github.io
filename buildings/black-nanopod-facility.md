@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/black-nanopod-facility/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：黒ナノポッド施設（Black Nanopod Facility）
 
 ゲーム内の説明：この施設は黒ナノポッドを安全に取り扱える場所です。ここでは黒ナノポッドをゾーイの作ったわなに利用したり、普通のナノポッドにも変換可能、さらに感染した兵士達までも作り出せます。

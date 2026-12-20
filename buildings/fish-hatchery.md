@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/fish-hatchery/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：養殖所（Fish Hatchery）
 
 ゲーム内の説明：魚類心理学に精通したとある技師のノウハウで、恐ろしい海の怪物も帝国の駒として生まれ変わるぞ！

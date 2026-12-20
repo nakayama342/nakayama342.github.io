@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/red-leaf-maple/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：モミジの木（Red Leaf Maple）
 
 ゲーム内の説明：木を植え育てて、基地の酸素供給を上げよう！

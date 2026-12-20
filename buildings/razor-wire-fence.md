@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/razor-wire-fence/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：有刺鉄線フェンス（Razor-wire Fence）
 
 ゲーム内の説明：+3%経験値とゴールド

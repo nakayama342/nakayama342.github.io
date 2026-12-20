@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/rambutan-orchard/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ランブータン農園（Rambutan Orchard）
 
 ゲーム内の説明：誰もランブータンの味を知らない。不思議な事だけど事実だから仕方ない。

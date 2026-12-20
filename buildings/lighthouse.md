@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/lighthouse/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：灯台（Lighthouse）
 
 ゲーム内の説明：ショップ・農場で+12%のゴールドと+8%の経験値ボーナス。

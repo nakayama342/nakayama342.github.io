@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/high-capacity-vault/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：特大金庫（High Capacity Vault）
 
 ゲーム内の説明：もしあなたが物を捨てれないもったいない症候群なら、この金庫はとてもおすすめ！何から何まで貯める事ができます。

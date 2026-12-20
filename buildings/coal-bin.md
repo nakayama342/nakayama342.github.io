@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/coal-bin/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：石炭貯蔵庫（Coal Bin）
 
 ゲーム内の説明：+12% 石炭発掘率

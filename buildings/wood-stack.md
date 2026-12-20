@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/wood-stack/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：材木の山（Wood Stack）
 
 ゲーム内の説明：+7% 伐採率

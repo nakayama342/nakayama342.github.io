@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/adv-oil-pump/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ハイテク石油ポンプ（Adv. Oil Pump）
 
 ゲーム内の説明：グレードアップして石油の発掘量アップ！

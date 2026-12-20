@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/recycling-plant/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：再利用工場（Recycling Plant）
 
 ゲーム内の説明：価値のないゴミを、価値のあるゴールドへ変えることのできる工場。そのため皮肉にも、価値のないゴミを集めようと浪費してしまいがち。

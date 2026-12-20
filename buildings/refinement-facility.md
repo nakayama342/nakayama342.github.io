@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/refinement-facility/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：精製工場（Refinement Facility）
 
 ゲーム内の説明：ここでは貴重な資源を使って、さらに貴重な資源に精製します。費用ですか？かかりませんよ。どうやって儲けを出すか？軍事施設なんてそんなもんですよ。

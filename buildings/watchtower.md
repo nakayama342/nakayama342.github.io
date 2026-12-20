@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/watchtower/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：監視塔（Watchtower）
 
 ゲーム内の説明：この監視塔は経験を積んでなく、感謝もされない兵達までも威厳がある様にみせてしまう。

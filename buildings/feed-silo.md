@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/feed-silo/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：サイロ（Feed Silo）（Feed Silo）
 
 ゲーム内の説明：+5% 経験値

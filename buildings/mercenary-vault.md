@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/mercenary-vault/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：報酬目当ての金庫（Mercenary Vault）
 
 ゲーム内の説明：銀狼達はゴールドが大好き。そしてあなたはゴールドを持っている。何かできるのでは？

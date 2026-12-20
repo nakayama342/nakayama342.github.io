@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/blue-head-statue/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：青い頭の像（Blue Head Statue）
 
 ゲーム内の説明：「バトルネーションズ」の戦闘用マスクを称えたもの。兵士たちも気に入ることでしょう。

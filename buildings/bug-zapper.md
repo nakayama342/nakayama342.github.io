@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/bug-zapper/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：虫取り（Bug Zapper）
 
 ゲーム内の説明：+7%ゴールド、+2%経験値

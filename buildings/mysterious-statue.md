@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/mysterious-statue/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：謎の像（Mysterious Statue）
 
 ゲーム内の説明：+20%ゴールド

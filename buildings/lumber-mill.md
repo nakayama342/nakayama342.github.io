@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/lumber-mill/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：製材所（Lumber Mill）
 
 ゲーム内の説明：グレードアップして木材の生産量アップ！

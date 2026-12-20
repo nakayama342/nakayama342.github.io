@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/dirt-road/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：砂利道（Dirt Road）
 
 ゲーム内の説明：農場で2%の経験値ボーナス。

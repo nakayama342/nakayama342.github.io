@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/propane-tank/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：プロパンタンク（Propane Tank）
 
 ゲーム内の説明：放火癖がある人にはぴったりの贈り物です。

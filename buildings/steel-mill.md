@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/steel-mill/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：製鋼所（Steel Mill）
 
 ゲーム内の説明：グレードアップして鋼の生産量アップ！

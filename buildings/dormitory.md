@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/dormitory/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：寮（Dormitory）
 
 ゲーム内の説明：グレードアップして経験値と税金徴収アップ！

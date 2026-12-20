@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/hospital/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：病院（Hospital）
 
 ゲーム内の説明：グレードアップして治療費と治療時間を削減し、順番待ちを増やそう！

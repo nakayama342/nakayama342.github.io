@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/annual-jubilee-charity-drive/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：歳末助け合い（Annual Jubilee Charity Drive）
 
 ゲーム内の説明：グレードアップして景品を手に入れろ！

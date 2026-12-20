@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/giant-anchor/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：大きな錨（Giant Anchor）
 
 ゲーム内の説明：住宅近くに置けば+8%のゴールドと+6%の経験値ボーナス。

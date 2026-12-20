@@ -3,7 +3,7 @@
 バトルネーションズ（Battle Nations）の建物。
 
 - ページ：https://nakayama342.github.io/buildings/home-security-store/
-- データの時点：2026-12-13
+- データの時点：2026-12-19
 - 名前：ホームセキュリティー店（Home Security Store）
 
 ゲーム内の説明：グレードアップしてゴールド報酬アップ！
