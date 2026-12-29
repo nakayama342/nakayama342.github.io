@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv31以上。ミッション：[巨大魚釣り](https://nakayama342.github.io/missions/72/)を完了 |
-| 建設費用 | コンクリ 2,000、ゴールド 65,000、木材 4,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 65,000、[木材](https://nakayama342.github.io/resources/lumber/) 4,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 2人 |
 | 大きさ | 5×4マス |

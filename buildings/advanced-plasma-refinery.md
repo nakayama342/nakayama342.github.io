@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv67以上。ミッション：[さまたげられた夢](https://nakayama342.github.io/missions/1124/)を完了 |
-| 建設費用 | ナノポッド 160 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 160 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×5マス |
@@ -44,7 +44,7 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| ビーカー1杯のプラズマ | 1 | 4時間 | 試験管 14、石油 1,050 | プラズマ 8 | — |
-| ドラム缶1つ分のプラズマ | 1 | 8時間 | 試験管 24、石油 2,150 | プラズマ 12 | — |
-| プラズマドラム缶の山 | 1 | 16時間 | 試験管 33、石油 3,750 | プラズマ 16 | — |
-| タンカー1隻分のプラズマ | 1 | 1日 | 試験管 44、石油 6,000 | プラズマ 20 | — |
+| ビーカー1杯のプラズマ | 1 | 4時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 14、[石油](https://nakayama342.github.io/resources/oil/) 1,050 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 8 | — |
+| ドラム缶1つ分のプラズマ | 1 | 8時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 24、[石油](https://nakayama342.github.io/resources/oil/) 2,150 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 12 | — |
+| プラズマドラム缶の山 | 1 | 16時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 33、[石油](https://nakayama342.github.io/resources/oil/) 3,750 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 16 | — |
+| タンカー1隻分のプラズマ | 1 | 1日 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 44、[石油](https://nakayama342.github.io/resources/oil/) 6,000 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 20 | — |

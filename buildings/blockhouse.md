@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv25以上 |
-| 建設費用 | コンクリ 3,450、ゴールド 30,000、鉄 4,600 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 3,450、[ゴールド](https://nakayama342.github.io/resources/gold/) 30,000、[鉄](https://nakayama342.github.io/resources/iron/) 4,600 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 2人 |
 | 大きさ | 3×3マス |

@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv18以上 |
-| 建設費用 | ナノポッド 70 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 70 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 竹 | 2 | 1時間 | ゴールド 90 | ゴールド 300 | 210 |
-| イラクサ | 2 | 3時間 | ゴールド 145 | ゴールド 465 | 320 |
-| ジュート | 2 | 6時間 | ゴールド 240 | ゴールド 800 | 550 |
-| 麻 | 2 | 12時間 | ゴールド 400 | ゴールド 1,300 | 910 |
-| 木綿 | 2 | 1日 | ゴールド 620 | ゴールド 2,000 | 1,400 |
+| 竹 | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 90 | [ゴールド](https://nakayama342.github.io/resources/gold/) 300 | 210 |
+| イラクサ | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 145 | [ゴールド](https://nakayama342.github.io/resources/gold/) 465 | 320 |
+| ジュート | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 240 | [ゴールド](https://nakayama342.github.io/resources/gold/) 800 | 550 |
+| 麻 | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,300 | 910 |
+| 木綿 | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 620 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,000 | 1,400 |

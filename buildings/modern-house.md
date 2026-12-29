@@ -18,12 +18,12 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | プレイヤーLv34以上。人口の上限までに4人の空き |
-| 建設費用 | コンクリ 2,350、ゴールド 8,000、木材 1,775 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,350、[ゴールド](https://nakayama342.github.io/resources/gold/) 8,000、[木材](https://nakayama342.github.io/resources/lumber/) 1,775 |
 | 建設時間 | 1日 |
 | 大きさ | 4×4マス |
 | 最大レベル | Lv10 |
 | 人口 | ＋4人 |
-| 税収（基本） | ゴールド 550・経験値55（間隔 1200） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 550・経験値55（間隔 1200） |
 
 ## 施設レベル別の値とグレードアップ
 

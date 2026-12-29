@@ -19,7 +19,7 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv26以上 |
-| 建設費用 | コンクリ 2,000、ゴールド 25,000、木材 1,200、鋼 500 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 25,000、[木材](https://nakayama342.github.io/resources/lumber/) 1,200、[鋼](https://nakayama342.github.io/resources/steel/) 500 |
 | 大きさ | 3×3マス |
 | 近くの建物への効果 | ゴールド ＋12%・経験値 ＋8%（範囲 10） |
 

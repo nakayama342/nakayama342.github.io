@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv15以上 |
-| 建設費用 | ナノポッド 160 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 160 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 3×3マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| コンクリート1カップ | 1 | 1時間 | 石 335 | コンクリ 220 | — |
-| アスファルトのバケツ | 1 | 2時間 | 石 665 | コンクリ 440 | — |
-| 即席駐車場 | 1 | 5時間 | 石 1,135 | コンクリ 745 | — |
-| プレハブ建築材 | 1 | 10時間 | 石 1,800 | コンクリ 1,200 | — |
-| タンクローリー | 1 | 20時間 | 石 2,665 | コンクリ 1,750 | — |
+| コンクリート1カップ | 1 | 1時間 | [石](https://nakayama342.github.io/resources/stone/) 335 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 220 | — |
+| アスファルトのバケツ | 1 | 2時間 | [石](https://nakayama342.github.io/resources/stone/) 665 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 440 | — |
+| 即席駐車場 | 1 | 5時間 | [石](https://nakayama342.github.io/resources/stone/) 1,135 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 745 | — |
+| プレハブ建築材 | 1 | 10時間 | [石](https://nakayama342.github.io/resources/stone/) 1,800 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 1,200 | — |
+| タンクローリー | 1 | 20時間 | [石](https://nakayama342.github.io/resources/stone/) 2,665 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 1,750 | — |
 
 ミッションの最中だけ作れる品物：コンクリ修繕キット

@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv53以上。ミッション：[デカい凶悪な虫](https://nakayama342.github.io/missions/767/)を完了 |
-| 建設費用 | ゴールド 80,000、石 3,500、木 1,500 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 80,000、[石](https://nakayama342.github.io/resources/stone/) 3,500、[木](https://nakayama342.github.io/resources/wood/) 1,500 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 5×5マス |

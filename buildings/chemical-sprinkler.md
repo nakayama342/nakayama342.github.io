@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv42以上 |
-| 建設費用 | 試験管 5、ゴールド 14,800、鋼 1,250 |
+| 建設費用 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 5、[ゴールド](https://nakayama342.github.io/resources/gold/) 14,800、[鋼](https://nakayama342.github.io/resources/steel/) 1,250 |
 | 建設時間 | 8時間 |
 | 必要な作業員 | 1人 |
 | 大きさ | 2×2マス |

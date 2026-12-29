@@ -16,5 +16,5 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv23以上 |
-| 建設費用 | ゴールド 18,000、石 2,250 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 18,000、[石](https://nakayama342.github.io/resources/stone/) 2,250 |
 | 大きさ | 2×2マス |

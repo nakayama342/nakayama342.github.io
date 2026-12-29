@@ -16,11 +16,11 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv7以上 |
-| 建設費用 | ナノポッド 105 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 105 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 2×2マス |
-| 保管できる量 | ＋石炭 2,000、コンクリ 2,000、鉄 2,000、木材 2,000、石油 2,000、鋼 2,000、石 2,000、木 2,000 |
+| 保管できる量 | ＋[石炭](https://nakayama342.github.io/resources/coal/) 2,000、[コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[鉄](https://nakayama342.github.io/resources/iron/) 2,000、[木材](https://nakayama342.github.io/resources/lumber/) 2,000、[石油](https://nakayama342.github.io/resources/oil/) 2,000、[鋼](https://nakayama342.github.io/resources/steel/) 2,000、[石](https://nakayama342.github.io/resources/stone/) 2,000、[木](https://nakayama342.github.io/resources/wood/) 2,000 |
 
 ## 目標に出てくるミッション（1件）
 

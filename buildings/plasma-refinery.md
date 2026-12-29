@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv67以上。ミッション：[さまたげられた夢](https://nakayama342.github.io/missions/1124/)を完了 |
-| 建設費用 | コンクリ 5,400、ゴールド 250,000、鋼 7,200 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 5,400、[ゴールド](https://nakayama342.github.io/resources/gold/) 250,000、[鋼](https://nakayama342.github.io/resources/steel/) 7,200 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×5マス |
@@ -44,7 +44,7 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 小瓶1つ分のプラズマ | 1 | 4時間 | 試験管 12、石油 1,200 | プラズマ 4 | — |
-| 小型缶1つ分のプラズマ | 1 | 8時間 | 試験管 26、石油 3,300 | プラズマ 8 | — |
-| タンク1つ分のプラズマ | 1 | 16時間 | 試験管 41、石油 5,850 | プラズマ 12 | — |
-| 大樽1つ分のプラズマ | 1 | 1日 | 試験管 57、石油 9,600 | プラズマ 16 | — |
+| 小瓶1つ分のプラズマ | 1 | 4時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 12、[石油](https://nakayama342.github.io/resources/oil/) 1,200 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 4 | — |
+| 小型缶1つ分のプラズマ | 1 | 8時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 26、[石油](https://nakayama342.github.io/resources/oil/) 3,300 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 8 | — |
+| タンク1つ分のプラズマ | 1 | 16時間 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 41、[石油](https://nakayama342.github.io/resources/oil/) 5,850 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 12 | — |
+| 大樽1つ分のプラズマ | 1 | 1日 | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 57、[石油](https://nakayama342.github.io/resources/oil/) 9,600 | [プラズマ](https://nakayama342.github.io/resources/plasma/) 16 | — |

@@ -16,11 +16,11 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv18以上 |
-| 建設費用 | ゴールド 75,000、石 3,750、木 2,500 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 75,000、[石](https://nakayama342.github.io/resources/stone/) 3,750、[木](https://nakayama342.github.io/resources/wood/) 2,500 |
 | 建設時間 | 1日12時間 |
 | 必要な作業員 | 8人 |
 | 大きさ | 4×4マス |
-| 保管できる量 | ＋石炭 1,000、コンクリ 1,000、鉄 1,000、木材 1,000、石油 1,000、鋼 1,000、石 1,000、木 1,000 |
+| 保管できる量 | ＋[石炭](https://nakayama342.github.io/resources/coal/) 1,000、[コンクリ](https://nakayama342.github.io/resources/concrete/) 1,000、[鉄](https://nakayama342.github.io/resources/iron/) 1,000、[木材](https://nakayama342.github.io/resources/lumber/) 1,000、[石油](https://nakayama342.github.io/resources/oil/) 1,000、[鋼](https://nakayama342.github.io/resources/steel/) 1,000、[石](https://nakayama342.github.io/resources/stone/) 1,000、[木](https://nakayama342.github.io/resources/wood/) 1,000 |
 
 ## 目標に出てくるミッション（1件）
 

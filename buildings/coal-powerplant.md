@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | ミッション：[焦点実験](https://nakayama342.github.io/missions/874/)を完了。ミッションはLv43から |
-| 建設費用 | ゴールド 30,000、木材 5,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 30,000、[木材](https://nakayama342.github.io/resources/lumber/) 5,000 |
 | 大きさ | 3×3マス |
 
 ## 目標に出てくるミッション（1件）

@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv69以上 |
-| 建設費用 | ナノポッド 120 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 120 |
 | 建設時間 | 9時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×5マス |
@@ -43,8 +43,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| バナナの皮 | 1 | 2時間 | ゴールド 277 | ゴールド 991 | 686 |
-| 古新聞 | 2 | 4時間 | ゴールド 520 | ゴールド 1,857 | 1,285 |
-| ビンと缶 | 2 | 8時間 | ゴールド 814 | ゴールド 2,910 | 2,015 |
-| ゴミ | 2 | 18時間 | ゴールド 1,473 | ゴールド 5,264 | 3,645 |
-| 錆びたタンク | 2 | 1日 | ゴールド 1,733 | ゴールド 6,194 | 4,287 |
+| バナナの皮 | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 277 | [ゴールド](https://nakayama342.github.io/resources/gold/) 991 | 686 |
+| 古新聞 | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 520 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,857 | 1,285 |
+| ビンと缶 | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 814 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,910 | 2,015 |
+| ゴミ | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,473 | [ゴールド](https://nakayama342.github.io/resources/gold/) 5,264 | 3,645 |
+| 錆びたタンク | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,733 | [ゴールド](https://nakayama342.github.io/resources/gold/) 6,194 | 4,287 |

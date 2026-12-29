@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv24以上。1つだけ建てられる |
-| 建設費用 | 勲章 40、コンクリ 5,000、鉄 6,650 |
+| 建設費用 | [勲章](https://nakayama342.github.io/resources/bars/) 40、[コンクリ](https://nakayama342.github.io/resources/concrete/) 5,000、[鉄](https://nakayama342.github.io/resources/iron/) 6,650 |
 | 建設時間 | 1日12時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 6×6マス |

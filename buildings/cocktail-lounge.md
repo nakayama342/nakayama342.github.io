@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv53以上 |
-| 建設費用 | ナノポッド 100 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 100 |
 | 建設時間 | 9時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| コークハイ | 2 | 2時間 | ゴールド 277 | ゴールド 901 | 624 |
-| ウォッカマティーニ | 2 | 4時間 | ゴールド 520 | ゴールド 1,689 | 1,169 |
-| マティーニ | 2 | 8時間 | ゴールド 814 | ゴールド 2,646 | 1,832 |
-| スコッチ | 1 | 18時間 | ゴールド 1,473 | ゴールド 4,786 | 3,314 |
-| ハイボール | 2 | 1日 | ゴールド 1,733 | ゴールド 5,631 | 3,898 |
+| コークハイ | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 277 | [ゴールド](https://nakayama342.github.io/resources/gold/) 901 | 624 |
+| ウォッカマティーニ | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 520 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,689 | 1,169 |
+| マティーニ | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 814 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,646 | 1,832 |
+| スコッチ | 1 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,473 | [ゴールド](https://nakayama342.github.io/resources/gold/) 4,786 | 3,314 |
+| ハイボール | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,733 | [ゴールド](https://nakayama342.github.io/resources/gold/) 5,631 | 3,898 |

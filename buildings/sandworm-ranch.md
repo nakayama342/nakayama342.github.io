@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv23以上。ミッション：[恐怖心は孤独な狩人](https://nakayama342.github.io/missions/599/)を完了 |
-| 建設費用 | コンクリ 3,200、ドクロ 20、木 3,200 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 3,200、[ドクロ](https://nakayama342.github.io/resources/skulls/) 20、[木](https://nakayama342.github.io/resources/wood/) 3,200 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -47,12 +47,12 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| サンドワームの刺身 | 2 | 5分 | ゴールド 10 | ゴールド 55 | 20 |
-| サンドワームフライ | 2 | 1時間 | ゴールド 150 | ゴールド 500 | 150 |
-| サンドワームのマリネ | 2 | 3時間 | ゴールド 240 | ゴールド 760 | 225 |
-| サンドワームスープ | 2 | 6時間 | ゴールド 400 | ゴールド 1,300 | 380 |
-| サンドワームステーキ | 2 | 12時間 | ゴールド 660 | ゴールド 2,150 | 640 |
-| サンドワーム塩漬け | 1 | 1日 | ゴールド 1,025 | ゴールド 3,325 | 980 |
+| サンドワームの刺身 | 2 | 5分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 10 | [ゴールド](https://nakayama342.github.io/resources/gold/) 55 | 20 |
+| サンドワームフライ | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 150 | [ゴールド](https://nakayama342.github.io/resources/gold/) 500 | 150 |
+| サンドワームのマリネ | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 240 | [ゴールド](https://nakayama342.github.io/resources/gold/) 760 | 225 |
+| サンドワームスープ | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,300 | 380 |
+| サンドワームステーキ | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 660 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,150 | 640 |
+| サンドワーム塩漬け | 1 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,025 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,325 | 980 |
 
 ## 目標に出てくるミッション（1件）
 

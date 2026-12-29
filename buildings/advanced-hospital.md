@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | ミッション：[実弾演習](https://nakayama342.github.io/missions/242/)／[衛生兵！（その3）](https://nakayama342.github.io/missions/467/)／非表示のミッション470のどれかを完了 |
-| 建設費用 | ナノポッド 180 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 180 |
 | 建設時間 | 2時間 |
 | 必要な作業員 | 1人 |
 | 大きさ | 5×5マス |

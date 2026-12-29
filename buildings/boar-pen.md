@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[イノシシ騒動（その８）](https://nakayama342.github.io/missions/192/)を完了。ミッションはLv9から |
-| 建設費用 | ゴールド 6,500、石 1,150、木 775 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 6,500、[石](https://nakayama342.github.io/resources/stone/) 1,150、[木](https://nakayama342.github.io/resources/wood/) 775 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 3×3マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| イノシシベーコン | 2 | 2時間 | ゴールド 50 | ゴールド 125 | 175 |
-| イノシシハム | 2 | 4時間 | ゴールド 90 | ゴールド 230 | 320 |
-| イノシシドッグ | 2 | 8時間 | ゴールド 145 | ゴールド 360 | 505 |
-| イノシシ足の塩漬け | 2 | 18時間 | ゴールド 260 | ゴールド 650 | 910 |
-| 薄切りイノシシ肉 | 2 | 1日 | ゴールド 310 | ゴールド 770 | 1,075 |
+| イノシシベーコン | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 50 | [ゴールド](https://nakayama342.github.io/resources/gold/) 125 | 175 |
+| イノシシハム | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 90 | [ゴールド](https://nakayama342.github.io/resources/gold/) 230 | 320 |
+| イノシシドッグ | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 145 | [ゴールド](https://nakayama342.github.io/resources/gold/) 360 | 505 |
+| イノシシ足の塩漬け | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 260 | [ゴールド](https://nakayama342.github.io/resources/gold/) 650 | 910 |
+| 薄切りイノシシ肉 | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 310 | [ゴールド](https://nakayama342.github.io/resources/gold/) 770 | 1,075 |
 
 ミッションの最中だけ作れる品物：うりぼう、イノシシ牧場を一掃する、ｷｬｼﾃﾞｨｰのｽﾍﾟｼｬﾙﾊﾞｰﾍﾞｷｭｰ、イノシシ足の塩漬け、接着剤、「天然」イノシシ燃料、レイダーの珍味、イノシシリブ、脂肪15％のイノシシひき肉
 

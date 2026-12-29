@@ -16,8 +16,8 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv34以上 |
-| 建設費用 | コンクリ 7,000、ゴールド 125,000、木材 5,300 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 7,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 125,000、[木材](https://nakayama342.github.io/resources/lumber/) 5,300 |
 | 建設時間 | 1日12時間 |
 | 必要な作業員 | 6人 |
 | 大きさ | 4×4マス |
-| 保管できる量 | ＋石炭 1,500、コンクリ 1,500、鉄 1,500、木材 1,500、石油 1,500、鋼 1,500、石 1,500、木 1,500 |
+| 保管できる量 | ＋[石炭](https://nakayama342.github.io/resources/coal/) 1,500、[コンクリ](https://nakayama342.github.io/resources/concrete/) 1,500、[鉄](https://nakayama342.github.io/resources/iron/) 1,500、[木材](https://nakayama342.github.io/resources/lumber/) 1,500、[石油](https://nakayama342.github.io/resources/oil/) 1,500、[鋼](https://nakayama342.github.io/resources/steel/) 1,500、[石](https://nakayama342.github.io/resources/stone/) 1,500、[木](https://nakayama342.github.io/resources/wood/) 1,500 |

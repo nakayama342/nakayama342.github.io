@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv25以上。ミッション：[波とともに](https://nakayama342.github.io/missions/20/)を完了 |
-| 建設費用 | コンクリ 1,200、ゴールド 20,000、鋼 1,500 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 1,200、[ゴールド](https://nakayama342.github.io/resources/gold/) 20,000、[鋼](https://nakayama342.github.io/resources/steel/) 1,500 |
 | 建設時間 | 6時間 |
 | 必要な作業員 | 2人 |
 | 大きさ | 5×4マス |

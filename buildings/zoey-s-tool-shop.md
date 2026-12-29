@@ -22,7 +22,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[ゾーイに道具を（その1）](https://nakayama342.github.io/missions/562/)／非表示のミッション566／[ゾーイに道具を（その3）](https://nakayama342.github.io/missions/1279/)のどれかを完了 |
-| 建設費用 | ナノポッド 120 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 120 |
 | 建設時間 | 2時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -49,10 +49,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| ジェット剪定ばさみ | — | 2時間 | ゴールド 223 | ゴールド 724 | 215 |
-| モーター付きハンマー | — | 4時間 | ゴールド 417 | ゴールド 1,357 | 403 |
-| プラズマたいまつ | — | 8時間 | ゴールド 654 | ゴールド 2,126 | 631 |
-| ターボ六角棒スパナ | — | 18時間 | ゴールド 1,183 | ゴールド 3,844 | 1,141 |
-| 鋲打ちマシンガン | — | 1日 | ゴールド 1,391 | ゴールド 4,522 | 1,342 |
+| ジェット剪定ばさみ | — | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 223 | [ゴールド](https://nakayama342.github.io/resources/gold/) 724 | 215 |
+| モーター付きハンマー | — | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 417 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,357 | 403 |
+| プラズマたいまつ | — | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 654 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,126 | 631 |
+| ターボ六角棒スパナ | — | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,183 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,844 | 1,141 |
+| 鋲打ちマシンガン | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,391 | [ゴールド](https://nakayama342.github.io/resources/gold/) 4,522 | 1,342 |
 
 ミッションの最中だけ作れる品物：メス、骨のこぎり、毛抜き

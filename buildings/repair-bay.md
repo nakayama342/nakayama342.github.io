@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv5以上。1つだけ建てられる |
-| 建設費用 | ゴールド 2,000、石 75 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,000、[石](https://nakayama342.github.io/resources/stone/) 75 |
 | 建設時間 | 2時間 |
 | 必要な作業員 | 2人 |
 | 大きさ | 3×3マス |

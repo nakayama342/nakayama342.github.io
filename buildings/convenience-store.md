@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv35以上 |
-| 建設費用 | コンクリ 2,000、ゴールド 12,000、木材 3,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 12,000、[木材](https://nakayama342.github.io/resources/lumber/) 3,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,12 +47,12 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| グミワーム | 2 | 5分 | ゴールド 7 | ゴールド 29 | 22 |
-| 特大ソーダ | 2 | 1時間 | ゴールド 108 | ゴールド 271 | 162 |
-| 古いホットドッグ | 2 | 3時間 | ゴールド 166 | ゴールド 415 | 249 |
-| 生暖かいタキートス | 2 | 6時間 | ゴールド 282 | ゴールド 704 | 422 |
-| 不公正取引コーヒー | 2 | 12時間 | ゴールド 469 | ゴールド 1,174 | 704 |
-| ストーンスター | 2 | 1日 | ゴールド 722 | ゴールド 1,805 | 1,083 |
+| グミワーム | 2 | 5分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 7 | [ゴールド](https://nakayama342.github.io/resources/gold/) 29 | 22 |
+| 特大ソーダ | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 108 | [ゴールド](https://nakayama342.github.io/resources/gold/) 271 | 162 |
+| 古いホットドッグ | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 166 | [ゴールド](https://nakayama342.github.io/resources/gold/) 415 | 249 |
+| 生暖かいタキートス | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 282 | [ゴールド](https://nakayama342.github.io/resources/gold/) 704 | 422 |
+| 不公正取引コーヒー | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 469 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,174 | 704 |
+| ストーンスター | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 722 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,805 | 1,083 |
 
 ミッションの最中だけ作れる品物：季節外れのチョコレート
 

@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv32以上 |
-| 建設費用 | コンクリ 4,425、ゴールド 50,000、木材 3,325 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 4,425、[ゴールド](https://nakayama342.github.io/resources/gold/) 50,000、[木材](https://nakayama342.github.io/resources/lumber/) 3,325 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,12 +47,12 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 戦場用ヘルメット | 2 | 5分 | ゴールド 8 | ゴールド 28 | 20 |
-| ガスマスク | 2 | 1時間 | ゴールド 100 | ゴールド 255 | 150 |
-| オレンジの肩パッド | 2 | 3時間 | ゴールド 155 | ゴールド 390 | 235 |
-| ブーツ | 2 | 6時間 | ゴールド 265 | ゴールド 660 | 400 |
-| 戦場用コート | 2 | 12時間 | ゴールド 440 | ゴールド 1,100 | 660 |
-| 正装用コート | 2 | 1日 | ゴールド 680 | ゴールド 1,700 | 1,000 |
+| 戦場用ヘルメット | 2 | 5分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 8 | [ゴールド](https://nakayama342.github.io/resources/gold/) 28 | 20 |
+| ガスマスク | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100 | [ゴールド](https://nakayama342.github.io/resources/gold/) 255 | 150 |
+| オレンジの肩パッド | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 155 | [ゴールド](https://nakayama342.github.io/resources/gold/) 390 | 235 |
+| ブーツ | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 265 | [ゴールド](https://nakayama342.github.io/resources/gold/) 660 | 400 |
+| 戦場用コート | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 440 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,100 | 660 |
+| 正装用コート | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 680 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,700 | 1,000 |
 
 ミッションの最中だけ作れる品物：レイダーの服、保安官の制服、忍者の黒装束、耐薬品性スーツ、反乱軍ヘルメット、反乱軍ブーツ、反乱軍ショルダーパッド、混粒靴ひも
 

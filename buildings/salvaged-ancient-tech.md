@@ -16,5 +16,5 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv65以上。ミッション：[実験X17との戦い](https://nakayama342.github.io/missions/1092/)を完了 |
-| 建設費用 | ゴールド 750,000、鋼 8,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 750,000、[鋼](https://nakayama342.github.io/resources/steel/) 8,000 |
 | 大きさ | 3×3マス |

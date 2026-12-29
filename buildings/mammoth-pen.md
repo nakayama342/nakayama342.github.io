@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv29以上 |
-| 建設費用 | ナノポッド 50 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 50 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 耳のホットケーキ | 2 | 2時間 | ゴールド 170 | ゴールド 560 | 165 |
-| 鼻の串焼き | 2 | 4時間 | ゴールド 320 | ゴールド 1,050 | 310 |
-| マンモスステーキ | 2 | 8時間 | ゴールド 500 | ゴールド 1,630 | 485 |
-| マンモスレザー | 1 | 18時間 | ゴールド 910 | ゴールド 3,000 | 880 |
-| マンモススペアリブ | 2 | 1日 | ゴールド 1,070 | ゴールド 3,500 | 1,030 |
+| 耳のホットケーキ | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 170 | [ゴールド](https://nakayama342.github.io/resources/gold/) 560 | 165 |
+| 鼻の串焼き | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 320 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,050 | 310 |
+| マンモスステーキ | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 500 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,630 | 485 |
+| マンモスレザー | 1 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 910 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,000 | 880 |
+| マンモススペアリブ | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,070 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,500 | 1,030 |

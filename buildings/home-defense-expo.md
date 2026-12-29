@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv16以上 |
-| 建設費用 | ナノポッド 30 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 30 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,9 +47,9 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 撒きびしマット | 2 | 15分 | ゴールド 18 | ゴールド 96 | 180 |
-| 爆発ノーム | 2 | 2時間 | ゴールド 46 | ゴールド 149 | 240 |
-| 火炎放射フラミンゴ | 2 | 4時間 | ゴールド 86 | ゴールド 279 | 451 |
-| 番ラプター | 2 | 8時間 | ゴールド 135 | ゴールド 437 | 706 |
-| 自動監視銃 | 2 | 18時間 | ゴールド 243 | ゴールド 791 | 1,277 |
-| 感電ドアベル | 2 | 1日 | ゴールド 286 | ゴールド 930 | 1,503 |
+| 撒きびしマット | 2 | 15分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 18 | [ゴールド](https://nakayama342.github.io/resources/gold/) 96 | 180 |
+| 爆発ノーム | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 46 | [ゴールド](https://nakayama342.github.io/resources/gold/) 149 | 240 |
+| 火炎放射フラミンゴ | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 86 | [ゴールド](https://nakayama342.github.io/resources/gold/) 279 | 451 |
+| 番ラプター | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 135 | [ゴールド](https://nakayama342.github.io/resources/gold/) 437 | 706 |
+| 自動監視銃 | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 243 | [ゴールド](https://nakayama342.github.io/resources/gold/) 791 | 1,277 |
+| 感電ドアベル | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 286 | [ゴールド](https://nakayama342.github.io/resources/gold/) 930 | 1,503 |

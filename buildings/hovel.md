@@ -18,12 +18,12 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | ミッション：[衛生兵！（その2）](https://nakayama342.github.io/missions/466/)／[衛生兵！（その3）](https://nakayama342.github.io/missions/467/)／[パン工房の建設](https://nakayama342.github.io/missions/718/)のどれかを完了。人口の上限までに5人の空き |
-| 建設費用 | ゴールド 800、石 150、木 25 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 800、[石](https://nakayama342.github.io/resources/stone/) 150、[木](https://nakayama342.github.io/resources/wood/) 25 |
 | 建設時間 | 1時間 |
 | 大きさ | 4×4マス |
 | 最大レベル | Lv10 |
 | 人口 | ＋5人 |
-| 税収（基本） | ゴールド 75・経験値8（間隔 240） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 75・経験値8（間隔 240） |
 
 ## 施設レベル別の値とグレードアップ
 

@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv24以上 |
-| 建設費用 | ナノポッド 160 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 160 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×4マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 木材（小） | 1 | 1時間 | 木 400 | 木材 265 | — |
-| 木材（大） | 1 | 2時間 | 木 735 | 木材 480 | — |
-| 大量の木材 | 1 | 5時間 | 木 1,265 | 木材 830 | — |
-| 森林減少 | 1 | 10時間 | 木 2,000 | 木材 1,325 | — |
-| 森林破壊 | 1 | 20時間 | 木 3,000 | 木材 2,000 | — |
+| 木材（小） | 1 | 1時間 | [木](https://nakayama342.github.io/resources/wood/) 400 | [木材](https://nakayama342.github.io/resources/lumber/) 265 | — |
+| 木材（大） | 1 | 2時間 | [木](https://nakayama342.github.io/resources/wood/) 735 | [木材](https://nakayama342.github.io/resources/lumber/) 480 | — |
+| 大量の木材 | 1 | 5時間 | [木](https://nakayama342.github.io/resources/wood/) 1,265 | [木材](https://nakayama342.github.io/resources/lumber/) 830 | — |
+| 森林減少 | 1 | 10時間 | [木](https://nakayama342.github.io/resources/wood/) 2,000 | [木材](https://nakayama342.github.io/resources/lumber/) 1,325 | — |
+| 森林破壊 | 1 | 20時間 | [木](https://nakayama342.github.io/resources/wood/) 3,000 | [木材](https://nakayama342.github.io/resources/lumber/) 2,000 | — |
 
 ミッションの最中だけ作れる品物：ラム樽、木材補修セット、紙テープ、バリケード

@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv31以上 |
-| 建設費用 | コンクリ 4,275、ゴールド 40,000、木材 3,225 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 4,275、[ゴールド](https://nakayama342.github.io/resources/gold/) 40,000、[木材](https://nakayama342.github.io/resources/lumber/) 3,225 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 業務用連打機 | 2 | 2時間 | ゴールド 110 | ゴールド 275 | 165 |
-| 自動圧搾機 | 2 | 4時間 | ゴールド 210 | ゴールド 520 | 310 |
-| ガスパワースクリュー | 2 | 8時間 | ゴールド 325 | ゴールド 800 | 485 |
-| 電気ギア裁断機 | 2 | 18時間 | ゴールド 585 | ゴールド 1,450 | 880 |
-| 空気圧粉砕機 | 2 | 1日 | ゴールド 690 | ゴールド 1,725 | 1,035 |
+| 業務用連打機 | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 110 | [ゴールド](https://nakayama342.github.io/resources/gold/) 275 | 165 |
+| 自動圧搾機 | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 210 | [ゴールド](https://nakayama342.github.io/resources/gold/) 520 | 310 |
+| ガスパワースクリュー | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 325 | [ゴールド](https://nakayama342.github.io/resources/gold/) 800 | 485 |
+| 電気ギア裁断機 | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 585 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,450 | 880 |
+| 空気圧粉砕機 | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 690 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,725 | 1,035 |
 
 ミッションの最中だけ作れる品物：ＤＡＶＥ９０００、金属探知機、ソナー改良キット、暗号解読機「コンブ」、死の粉スプリンクラー、死のとうがらし粉、レーザートーチ、介在変換回路、見た目のかっこいい装置、偽の試作品、巨大蜘蛛ロボット、無線傍受器、ロードスパイク、電磁気放電器、橋バイバイ、鉛の収納箱、盗聴テント、豆、装甲書類輸送機、毒ガス実験設備、足かせ
 

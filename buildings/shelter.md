@@ -18,12 +18,12 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | ミッション：非表示のミッション404／[キャンプの設営](https://nakayama342.github.io/missions/405/)／[衛生兵！（その2）](https://nakayama342.github.io/missions/466/)／[衛生兵！（その3）](https://nakayama342.github.io/missions/467/)のどれかを完了。人口の上限までに3人の空き |
-| 建設費用 | ゴールド 50 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 50 |
 | 建設時間 | 3秒 |
 | 大きさ | 3×3マス |
 | 最大レベル | Lv10 |
 | 人口 | ＋3人 |
-| 税収（基本） | ゴールド 15（間隔 5） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 15（間隔 5） |
 
 ## 施設レベル別の値とグレードアップ
 

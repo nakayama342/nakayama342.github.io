@@ -16,8 +16,8 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv45以上。1つだけ建てられる |
-| 建設費用 | コンクリ 4,000、ゴールド 450,500、鋼 5,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 4,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 450,500、[鋼](https://nakayama342.github.io/resources/steel/) 5,000 |
 | 建設時間 | 2日 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |
-| 税収（基本） | 試験管 4・経験値100（間隔 1440） |
+| 税収（基本） | [試験管](https://nakayama342.github.io/resources/chemical-vials/) 4・経験値100（間隔 1440） |

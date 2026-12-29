@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv51以上。ミッション：[事務長を探せ](https://nakayama342.github.io/missions/842/)を完了 |
-| 建設費用 | コンクリ 5,000、ゴールド 150,000、鋼 3,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 5,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 150,000、[鋼](https://nakayama342.github.io/resources/steel/) 3,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 5×5マス |

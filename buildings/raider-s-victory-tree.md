@@ -20,6 +20,6 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv55以上。1つだけ建てられる |
-| 建設費用 | ゴールド 90,000、スター 25、木 6,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 90,000、[スター](https://nakayama342.github.io/resources/stars/) 25、[木](https://nakayama342.github.io/resources/wood/) 6,000 |
 | 大きさ | 2×2マス |
 | 近くの建物への効果 | 経験値 ＋14%（範囲 6） |

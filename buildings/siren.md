@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv46以上。ミッション：[ビッグフットの嫌いな臭い](https://nakayama342.github.io/missions/759/)を完了。ミッションはLv47から |
-| 建設費用 | ゴールド 3,500、鋼 450、石 200 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,500、[鋼](https://nakayama342.github.io/resources/steel/) 450、[石](https://nakayama342.github.io/resources/stone/) 200 |
 | 大きさ | 2×2マス |
 
 ## 目標に出てくるミッション（1件）

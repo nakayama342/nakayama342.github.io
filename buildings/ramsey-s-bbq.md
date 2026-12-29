@@ -22,7 +22,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv35以上 |
-| 建設費用 | ナノポッド 150 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 150 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 3×3マス |
@@ -49,8 +49,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| ベイクドビーンズ | — | 2時間 | ゴールド 150 | ゴールド 343 | 472 |
-| スパイシーソーセージ | — | 4時間 | ゴールド 270 | ゴールド 575 | 864 |
-| ラプターブリスケット | — | 8時間 | ゴールド 435 | ゴールド 810 | 1,363 |
-| スモークマンモスリブ | — | 18時間 | ゴールド 780 | ゴールド 1,462 | 2,457 |
-| イノシシ肉とコールスロー | — | 1日 | ゴールド 930 | ゴールド 1,732 | 2,902 |
+| ベイクドビーンズ | — | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 150 | [ゴールド](https://nakayama342.github.io/resources/gold/) 343 | 472 |
+| スパイシーソーセージ | — | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 270 | [ゴールド](https://nakayama342.github.io/resources/gold/) 575 | 864 |
+| ラプターブリスケット | — | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 435 | [ゴールド](https://nakayama342.github.io/resources/gold/) 810 | 1,363 |
+| スモークマンモスリブ | — | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 780 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,462 | 2,457 |
+| イノシシ肉とコールスロー | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 930 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,732 | 2,902 |

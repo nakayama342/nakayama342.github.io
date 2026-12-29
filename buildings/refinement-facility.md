@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv42以上 |
-| 建設費用 | コンクリ 15,000、ゴールド 200,000、鋼 13,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 15,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 200,000、[鋼](https://nakayama342.github.io/resources/steel/) 13,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -25,7 +25,7 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 月桂樹 | — | 18時間 | 勲章 5 | 月桂樹 1 | — |
-| 部品 | — | 18時間 | ギア 5 | 部品 1 | — |
-| ネックレス | — | 18時間 | 牙 5 | ネックレス 1 | — |
-| パウダー | — | 18時間 | ドクロ 5 | パウダー 1 | — |
+| 月桂樹 | — | 18時間 | [勲章](https://nakayama342.github.io/resources/bars/) 5 | [月桂樹](https://nakayama342.github.io/resources/laurels/) 1 | — |
+| 部品 | — | 18時間 | [ギア](https://nakayama342.github.io/resources/gears/) 5 | [部品](https://nakayama342.github.io/resources/widgets/) 1 | — |
+| ネックレス | — | 18時間 | [牙](https://nakayama342.github.io/resources/teeth/) 5 | [ネックレス](https://nakayama342.github.io/resources/necklaces/) 1 | — |
+| パウダー | — | 18時間 | [ドクロ](https://nakayama342.github.io/resources/skulls/) 5 | [パウダー](https://nakayama342.github.io/resources/powder/) 1 | — |

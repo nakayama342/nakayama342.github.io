@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | ミッション：[第2ラウンド開始！](https://nakayama342.github.io/missions/174/)／[訓練日（その1）](https://nakayama342.github.io/missions/443/)／[訓練日（その2）](https://nakayama342.github.io/missions/457/)のどれかを完了。ミッションはLv1から |
-| 建設費用 | ゴールド 900、石 100 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 900、[石](https://nakayama342.github.io/resources/stone/) 100 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 1人 |
 | 大きさ | 2×2マス |

@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv14以上。ミッション：[レイダーの土地](https://nakayama342.github.io/missions/283/)を完了 |
-| 建設費用 | ドクロ 30、石 2,100、木 1,000 |
+| 建設費用 | [ドクロ](https://nakayama342.github.io/resources/skulls/) 30、[石](https://nakayama342.github.io/resources/stone/) 2,100、[木](https://nakayama342.github.io/resources/wood/) 1,000 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×4マス |

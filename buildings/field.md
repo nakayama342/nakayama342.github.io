@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv11以上 |
-| 建設費用 | ゴールド 3,500、石 550、木 275 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,500、[石](https://nakayama342.github.io/resources/stone/) 550、[木](https://nakayama342.github.io/resources/wood/) 275 |
 | 建設時間 | 18時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| キノア | 1 | 1時間 | ゴールド 40 | ゴールド 100 | 140 |
-| 米 | 1 | 3時間 | ゴールド 65 | ゴールド 155 | 220 |
-| モロコシ | 1 | 6時間 | ゴールド 110 | ゴールド 265 | 375 |
-| ヒモゲイトウ | 1 | 12時間 | ゴールド 180 | ゴールド 445 | 620 |
-| 小麦 | 1 | 1日 | ゴールド 275 | ゴールド 685 | 960 |
+| キノア | 1 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 40 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100 | 140 |
+| 米 | 1 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 65 | [ゴールド](https://nakayama342.github.io/resources/gold/) 155 | 220 |
+| モロコシ | 1 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 110 | [ゴールド](https://nakayama342.github.io/resources/gold/) 265 | 375 |
+| ヒモゲイトウ | 1 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 180 | [ゴールド](https://nakayama342.github.io/resources/gold/) 445 | 620 |
+| 小麦 | 1 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 275 | [ゴールド](https://nakayama342.github.io/resources/gold/) 685 | 960 |
 
 ミッションの最中だけ作れる品物：死のとうがらし
 

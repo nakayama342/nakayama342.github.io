@@ -19,6 +19,6 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv5以上 |
-| 建設費用 | ゴールド 500、石 25 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 500、[石](https://nakayama342.github.io/resources/stone/) 25 |
 | 大きさ | 2×2マス |
 | 近くの建物への効果 | 経験値 ＋2%（範囲 3） |

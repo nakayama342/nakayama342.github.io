@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv41以上 |
-| 建設費用 | コンクリ 10,000、ゴールド 65,000、木材 6,500 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 10,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 65,000、[木材](https://nakayama342.github.io/resources/lumber/) 6,500 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,12 +47,12 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| サンドワームサラミ | — | 15分 | ゴールド 28 | ゴールド 112 | 196 |
-| イノシシパストラミ | — | 2時間 | ゴールド 75 | ゴールド 187 | 261 |
-| ラプターすね肉 | — | 4時間 | ゴールド 140 | ゴールド 350 | 490 |
-| ラプター卵のピクルス | — | 8時間 | ゴールド 219 | ゴールド 548 | 768 |
-| マンモス鼻の薄切り | — | 18時間 | ゴールド 397 | ゴールド 992 | 1,388 |
-| ヘッドチーズ | — | 1日 | ゴールド 467 | ゴールド 1,167 | 1,633 |
+| サンドワームサラミ | — | 15分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 28 | [ゴールド](https://nakayama342.github.io/resources/gold/) 112 | 196 |
+| イノシシパストラミ | — | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 75 | [ゴールド](https://nakayama342.github.io/resources/gold/) 187 | 261 |
+| ラプターすね肉 | — | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 140 | [ゴールド](https://nakayama342.github.io/resources/gold/) 350 | 490 |
+| ラプター卵のピクルス | — | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 219 | [ゴールド](https://nakayama342.github.io/resources/gold/) 548 | 768 |
+| マンモス鼻の薄切り | — | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 397 | [ゴールド](https://nakayama342.github.io/resources/gold/) 992 | 1,388 |
+| ヘッドチーズ | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 467 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,167 | 1,633 |
 
 ミッションの最中だけ作れる品物：マンモスドクロ、儀式用の肉
 

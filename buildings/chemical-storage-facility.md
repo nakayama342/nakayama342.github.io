@@ -16,11 +16,11 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv41以上 |
-| 建設費用 | コンクリ 4,500、ゴールド 76,000、木材 3,300 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 4,500、[ゴールド](https://nakayama342.github.io/resources/gold/) 76,000、[木材](https://nakayama342.github.io/resources/lumber/) 3,300 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
-| 保管できる量 | ＋試験管 50 |
+| 保管できる量 | ＋[試験管](https://nakayama342.github.io/resources/chemical-vials/) 50 |
 
 ## 目標に出てくるミッション（1件）
 

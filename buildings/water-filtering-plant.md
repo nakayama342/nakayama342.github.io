@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv62以上 |
-| 建設費用 | コンクリ 7,000、ゴールド 350,000、木材 4,000、鋼 10,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 7,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 350,000、[木材](https://nakayama342.github.io/resources/lumber/) 4,000、[鋼](https://nakayama342.github.io/resources/steel/) 10,000 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -45,11 +45,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| コップ一杯の水 | 2 | 2時間 | ゴールド 300 | ゴールド 805 | 420 |
-| タンク一杯の水 | 2 | 4時間 | ゴールド 550 | ゴールド 1,410 | 780 |
-| 樽一杯の水 | 2 | 8時間 | ゴールド 835 | ゴールド 1,955 | 1,005 |
-| 浴槽一杯の水 | 2 | 18時間 | ゴールド 1,575 | ゴールド 3,880 | 1,510 |
-| プール一杯の水 | 2 | 1日 | ゴールド 1,835 | ゴールド 4,595 | 1,950 |
+| コップ一杯の水 | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 300 | [ゴールド](https://nakayama342.github.io/resources/gold/) 805 | 420 |
+| タンク一杯の水 | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 550 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,410 | 780 |
+| 樽一杯の水 | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 835 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,955 | 1,005 |
+| 浴槽一杯の水 | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,575 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,880 | 1,510 |
+| プール一杯の水 | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,835 | [ゴールド](https://nakayama342.github.io/resources/gold/) 4,595 | 1,950 |
 
 ミッションの最中だけ作れる品物：毒性テストキット
 

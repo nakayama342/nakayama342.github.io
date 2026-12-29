@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv36以上 |
-| 建設費用 | コンクリ 9,000、ゴールド 150,000、鋼 8,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 9,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 150,000、[鋼](https://nakayama342.github.io/resources/steel/) 8,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,12 +47,12 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 武器庫 | — | 5分 | ゴールド 7 | ゴールド 29 | 22 |
-| 監視カメラ | — | 1時間 | ゴールド 110 | ゴールド 275 | 165 |
-| パニックルーム | — | 3時間 | ゴールド 169 | ゴールド 422 | 253 |
-| 爆発物探知イノシシ | — | 6時間 | ゴールド 286 | ゴールド 715 | 429 |
-| 鉄のパンツ | — | 12時間 | ゴールド 477 | ゴールド 1,192 | 715 |
-| 監視ステーション | — | 1日 | ゴールド 733 | ゴールド 1,833 | 1,100 |
+| 武器庫 | — | 5分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 7 | [ゴールド](https://nakayama342.github.io/resources/gold/) 29 | 22 |
+| 監視カメラ | — | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 110 | [ゴールド](https://nakayama342.github.io/resources/gold/) 275 | 165 |
+| パニックルーム | — | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 169 | [ゴールド](https://nakayama342.github.io/resources/gold/) 422 | 253 |
+| 爆発物探知イノシシ | — | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 286 | [ゴールド](https://nakayama342.github.io/resources/gold/) 715 | 429 |
+| 鉄のパンツ | — | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 477 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,192 | 715 |
+| 監視ステーション | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 733 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,833 | 1,100 |
 
 ミッションの最中だけ作れる品物：備え付けレーザーライフル、気絶銃、危険なキャノン、巨大ショットガン
 

@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | ミッション：[辺境の洗礼](https://nakayama342.github.io/missions/201/)／非表示のミッション440／非表示のミッション454のどれかを完了。ミッションはLv1から |
-| 建設費用 | ゴールド 300、石 50 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 300、[石](https://nakayama342.github.io/resources/stone/) 50 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |

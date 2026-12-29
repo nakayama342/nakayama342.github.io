@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv67以上。ミッション：[支配者の力を振りかざし](https://nakayama342.github.io/missions/1126/)を完了 |
-| 建設費用 | コンクリ 6,000、ゴールド 450,000、鋼 5,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 6,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 450,000、[鋼](https://nakayama342.github.io/resources/steel/) 5,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 5×5マス |

@@ -16,8 +16,8 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv61以上。1つだけ建てられる |
-| 建設費用 | 勲章 1、コンクリ 15,000、ゴールド 5,000,000、鋼 15,000 |
+| 建設費用 | [勲章](https://nakayama342.github.io/resources/bars/) 1、[コンクリ](https://nakayama342.github.io/resources/concrete/) 15,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 5,000,000、[鋼](https://nakayama342.github.io/resources/steel/) 15,000 |
 | 建設時間 | 5日 |
 | 必要な作業員 | 15人 |
 | 大きさ | 4×4マス |
-| 税収（基本） | ゴールド 5,000・経験値20000（間隔 1440） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 5,000・経験値20000（間隔 1440） |

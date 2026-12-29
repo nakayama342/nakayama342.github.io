@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[ラプター（その５）](https://nakayama342.github.io/missions/534/)を完了 |
-| 建設費用 | ゴールド 3,750、鉄 200、石 300 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,750、[鉄](https://nakayama342.github.io/resources/iron/) 200、[石](https://nakayama342.github.io/resources/stone/) 300 |
 | 建設時間 | 6時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| ラプターナゲット | 2 | 1時間 | ゴールド 60 | ゴールド 155 | 90 |
-| ラプター手羽先 | 2 | 3時間 | ゴールド 100 | ゴールド 235 | 140 |
-| ラプター唐揚げ | 2 | 6時間 | ゴールド 160 | ゴールド 400 | 240 |
-| ラプターステーキ | 2 | 12時間 | ゴールド 270 | ゴールド 670 | 400 |
-| ラプターカツ | 2 | 1日 | ゴールド 410 | ゴールド 1,030 | 615 |
+| ラプターナゲット | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 60 | [ゴールド](https://nakayama342.github.io/resources/gold/) 155 | 90 |
+| ラプター手羽先 | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100 | [ゴールド](https://nakayama342.github.io/resources/gold/) 235 | 140 |
+| ラプター唐揚げ | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 160 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | 240 |
+| ラプターステーキ | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 270 | [ゴールド](https://nakayama342.github.io/resources/gold/) 670 | 400 |
+| ラプターカツ | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 410 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,030 | 615 |
 
 ミッションの最中だけ作れる品物：ラプタースープ、太ったラプター、ラプターの皮、運搬ラプター、虫下し、マンモスの赤ちゃんラプター詰め、ラプターの餌を作る、ラプター小屋の修理、辞表
 

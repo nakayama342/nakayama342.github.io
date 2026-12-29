@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv10以上 |
-| 建設費用 | 石 1,200、木 750 |
+| 建設費用 | [石](https://nakayama342.github.io/resources/stone/) 1,200、[木](https://nakayama342.github.io/resources/wood/) 750 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 5人 |
 | 大きさ | 5×5マス |

@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv65以上。1つだけ建てられる |
-| 建設費用 | コンクリ 2,000、ゴールド 125,000、木材 2,000、スター 10、鋼 2,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 125,000、[木材](https://nakayama342.github.io/resources/lumber/) 2,000、[スター](https://nakayama342.github.io/resources/stars/) 10、[鋼](https://nakayama342.github.io/resources/steel/) 2,000 |
 | 建設時間 | 1日12時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -25,6 +25,6 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| スターから経験値 | 35 | 1日 | スター 1 | — | 6,000 |
-| スターから勲章 | 35 | 4時間 | スター 1 | 勲章 1 | — |
-| スターからギア | 35 | 4時間 | スター 1 | ギア 1 | — |
+| スターから経験値 | 35 | 1日 | [スター](https://nakayama342.github.io/resources/stars/) 1 | — | 6,000 |
+| スターから勲章 | 35 | 4時間 | [スター](https://nakayama342.github.io/resources/stars/) 1 | [勲章](https://nakayama342.github.io/resources/bars/) 1 | — |
+| スターからギア | 35 | 4時間 | [スター](https://nakayama342.github.io/resources/stars/) 1 | [ギア](https://nakayama342.github.io/resources/gears/) 1 | — |

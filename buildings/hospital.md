@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | ミッション：[実弾演習](https://nakayama342.github.io/missions/242/)／[衛生兵！（その3）](https://nakayama342.github.io/missions/467/)／非表示のミッション470のどれかを完了。1つだけ建てられる |
-| 建設費用 | ゴールド 2,000、石 75 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,000、[石](https://nakayama342.github.io/resources/stone/) 75 |
 | 建設時間 | 15分 |
 | 必要な作業員 | 2人 |
 | 大きさ | 4×4マス |

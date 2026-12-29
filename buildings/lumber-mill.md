@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv24以上 |
-| 建設費用 | コンクリ 5,000、ゴールド 80,000、鉄 6,650 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 5,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 80,000、[鉄](https://nakayama342.github.io/resources/iron/) 6,650 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×4マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 荒い板 | 1 | 1時間 | 木 300 | 木材 150 | — |
-| きれいな板 | 1 | 3時間 | 木 550 | 木材 275 | — |
-| まっすぐな板 | 1 | 6時間 | 木 950 | 木材 475 | — |
-| ラミネート加工の柱 | 1 | 12時間 | 木 1,500 | 木材 750 | — |
-| 密封されたハリ | 1 | 1日 | 木 2,250 | 木材 1,125 | — |
+| 荒い板 | 1 | 1時間 | [木](https://nakayama342.github.io/resources/wood/) 300 | [木材](https://nakayama342.github.io/resources/lumber/) 150 | — |
+| きれいな板 | 1 | 3時間 | [木](https://nakayama342.github.io/resources/wood/) 550 | [木材](https://nakayama342.github.io/resources/lumber/) 275 | — |
+| まっすぐな板 | 1 | 6時間 | [木](https://nakayama342.github.io/resources/wood/) 950 | [木材](https://nakayama342.github.io/resources/lumber/) 475 | — |
+| ラミネート加工の柱 | 1 | 12時間 | [木](https://nakayama342.github.io/resources/wood/) 1,500 | [木材](https://nakayama342.github.io/resources/lumber/) 750 | — |
+| 密封されたハリ | 1 | 1日 | [木](https://nakayama342.github.io/resources/wood/) 2,250 | [木材](https://nakayama342.github.io/resources/lumber/) 1,125 | — |
 
 ミッションの最中だけ作れる品物：ラム樽、木材補修セット、紙テープ、バリケード

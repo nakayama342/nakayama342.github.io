@@ -18,6 +18,6 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv14以上 |
-| 建設費用 | ゴールド 7,000、木 550 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 7,000、[木](https://nakayama342.github.io/resources/wood/) 550 |
 | 大きさ | 2×2マス |
 | 近くの建物への効果 | ゴールド －10%（範囲 2） |

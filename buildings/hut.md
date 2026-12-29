@@ -18,12 +18,12 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | ミッション：[実弾演習](https://nakayama342.github.io/missions/242/)／[農業地帯](https://nakayama342.github.io/missions/471/)のどれかを完了。人口の上限までに5人の空き |
-| 建設費用 | ナノポッド 45 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 45 |
 | 建設時間 | 1時間 |
 | 大きさ | 3×3マス |
 | 最大レベル | Lv10 |
 | 人口 | ＋5人 |
-| 税収（基本） | ゴールド 200・経験値50（間隔 360） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 200・経験値50（間隔 360） |
 
 ## 施設レベル別の値とグレードアップ
 

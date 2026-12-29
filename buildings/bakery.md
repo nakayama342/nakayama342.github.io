@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv5以上 |
-| 建設費用 | ゴールド 600、石 100 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 600、[石](https://nakayama342.github.io/resources/stone/) 100 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 4人 |
 | 大きさ | 3×3マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| しなしなクラッカー | 1 | 2時間 | ゴールド 90 | ゴールド 220 | 55 |
-| カチカチマフィン | 2 | 4時間 | ゴールド 165 | ゴールド 410 | 105 |
-| じゃりじゃりベーグル | 2 | 8時間 | ゴールド 260 | ゴールド 640 | 165 |
-| 乾燥クランペット | 2 | 18時間 | ゴールド 460 | ゴールド 1,150 | 300 |
-| でこぼコーンブレッド | 2 | 1日 | ゴールド 550 | ゴールド 1,350 | 350 |
+| しなしなクラッカー | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 90 | [ゴールド](https://nakayama342.github.io/resources/gold/) 220 | 55 |
+| カチカチマフィン | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 165 | [ゴールド](https://nakayama342.github.io/resources/gold/) 410 | 105 |
+| じゃりじゃりベーグル | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 260 | [ゴールド](https://nakayama342.github.io/resources/gold/) 640 | 165 |
+| 乾燥クランペット | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 460 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,150 | 300 |
+| でこぼコーンブレッド | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 550 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,350 | 350 |
 
 ミッションの最中だけ作れる品物：レモンクッキー、謎の焼き菓子、チョコレートパイ、クッキー全部、ビッグフットフード、蜘蛛蜂クッキー、蜘蛛蜂シチュー、グルメコーヒー、デカいパイ、パイクッキー、スキムミルクコーヒー、おいしい朝食、サンドヴィッチ、焼き魚、チョコレートパイ、冬至祭のごちそう、ココア、かき氷
 

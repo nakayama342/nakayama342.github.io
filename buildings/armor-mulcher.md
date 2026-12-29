@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv60以上 |
-| 建設費用 | ゴールド 100,000、石油 6,000、鋼 5,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100,000、[石油](https://nakayama342.github.io/resources/oil/) 6,000、[鋼](https://nakayama342.github.io/resources/steel/) 5,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 1人 |
 | 大きさ | 2×2マス |

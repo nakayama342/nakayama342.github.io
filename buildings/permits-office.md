@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | プレイヤーLv30以上。1つだけ建てられる |
-| 建設費用 | コンクリ 7,000、ゴールド 40,000、木材 5,000、鋼 4,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 7,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 40,000、[木材](https://nakayama342.github.io/resources/lumber/) 5,000、[鋼](https://nakayama342.github.io/resources/steel/) 4,000 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |

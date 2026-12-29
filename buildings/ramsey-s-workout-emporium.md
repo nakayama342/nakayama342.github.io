@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv15以上。1つだけ建てられる |
-| 建設費用 | ゴールド 25,000、鉄 2,000、石 2,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 25,000、[鉄](https://nakayama342.github.io/resources/iron/) 2,000、[石](https://nakayama342.github.io/resources/stone/) 2,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -25,8 +25,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 腕立て伏せ | 1 | 2時間 | ゴールド 277 | — | 185 |
-| 重量トレーニング | 2 | 4時間 | ゴールド 520 | — | 295 |
-| 腹筋 | 2 | 8時間 | ゴールド 814 | — | 495 |
-| サイクリング | 2 | 18時間 | ゴールド 1,473 | — | 985 |
-| ヨガ | 2 | 1日 | ゴールド 1,733 | — | 1,110 |
+| 腕立て伏せ | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 277 | — | 185 |
+| 重量トレーニング | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 520 | — | 295 |
+| 腹筋 | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 814 | — | 495 |
+| サイクリング | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,473 | — | 985 |
+| ヨガ | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,733 | — | 1,110 |

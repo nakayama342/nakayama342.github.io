@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | ミッション：[石切場の建設](https://nakayama342.github.io/missions/206/)／[建設チーム](https://nakayama342.github.io/missions/448/)／[基礎固め](https://nakayama342.github.io/missions/464/)のどれかを完了 |
-| 建設費用 | ゴールド 200、石 50 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 200、[石](https://nakayama342.github.io/resources/stone/) 50 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |

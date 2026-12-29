@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv49以上 |
-| 建設費用 | コンクリ 3,000、ゴールド 80,000、鉄 200、木材 3,000、鋼 7,000、木 3,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 3,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 80,000、[鉄](https://nakayama342.github.io/resources/iron/) 200、[木材](https://nakayama342.github.io/resources/lumber/) 3,000、[鋼](https://nakayama342.github.io/resources/steel/) 7,000、[木](https://nakayama342.github.io/resources/wood/) 3,000 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 3×3マス |
@@ -27,11 +27,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 図画工作 | — | 2時間 | ゴールド 240 | — | 420 |
-| 古語 | — | 4時間 | ゴールド 450 | — | 800 |
-| 休み時間 | — | 8時間 | ゴールド 720 | — | 1,240 |
-| 武器修理 | — | 18時間 | ゴールド 1,290 | — | 2,260 |
-| お話の時間 | — | 1日 | ゴールド 1,500 | — | 2,650 |
+| 図画工作 | — | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 240 | — | 420 |
+| 古語 | — | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 450 | — | 800 |
+| 休み時間 | — | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 720 | — | 1,240 |
+| 武器修理 | — | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,290 | — | 2,260 |
+| お話の時間 | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,500 | — | 2,650 |
 
 ## 目標に出てくるミッション（1件）
 

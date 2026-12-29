@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv39以上 |
-| 建設費用 | ナノポッド 175 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 175 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,9 +47,9 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 地元で取れた野菜 | — | 15分 | ゴールド 28 | ゴールド 144 | 270 |
-| オーガ肉 | — | 2時間 | ゴールド 69 | ゴールド 223 | 361 |
-| 匠のチーズ | — | 4時間 | ゴールド 129 | ゴールド 419 | 676 |
-| 全粒粉パン | — | 8時間 | ゴールド 202 | ゴールド 656 | 1,059 |
-| 硫酸塩不使用ワイン | — | 18時間 | ゴールド 365 | ゴールド 1,186 | 1,916 |
-| トリュフオイル | — | 1日 | ゴールド 429 | ゴールド 1,395 | 2,254 |
+| 地元で取れた野菜 | — | 15分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 28 | [ゴールド](https://nakayama342.github.io/resources/gold/) 144 | 270 |
+| オーガ肉 | — | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 69 | [ゴールド](https://nakayama342.github.io/resources/gold/) 223 | 361 |
+| 匠のチーズ | — | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 129 | [ゴールド](https://nakayama342.github.io/resources/gold/) 419 | 676 |
+| 全粒粉パン | — | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 202 | [ゴールド](https://nakayama342.github.io/resources/gold/) 656 | 1,059 |
+| 硫酸塩不使用ワイン | — | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 365 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,186 | 1,916 |
+| トリュフオイル | — | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 429 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,395 | 2,254 |

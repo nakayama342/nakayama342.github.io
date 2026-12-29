@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv37以上 |
-| 建設費用 | コンクリ 3,650、ゴールド 75,000、木材 7,000、功績 40 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 3,650、[ゴールド](https://nakayama342.github.io/resources/gold/) 75,000、[木材](https://nakayama342.github.io/resources/lumber/) 7,000、[功績](https://nakayama342.github.io/resources/merits/) 40 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×4マス |

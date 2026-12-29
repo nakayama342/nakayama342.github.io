@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv21以上 |
-| 建設費用 | ナノポッド 160 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 160 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×5マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 鉄骨（小） | 1 | 2時間 | 石炭 135、鉄 400 | 鋼 350 | — |
-| 鉄骨（大） | 1 | 3時間 | 石炭 300、鉄 900 | 鋼 800 | — |
-| 良質な鋼 | 1 | 7時間 | 石炭 555、鉄 1,665 | 鋼 1,460 | — |
-| 大量の鉄骨 | 1 | 13時間 | 石炭 885、鉄 2,665 | 鋼 2,365 | — |
-| 近未来集合住宅 | 1 | 20時間 | 石炭 1,000、鉄 3,000 | 鋼 2,625 | — |
+| 鉄骨（小） | 1 | 2時間 | [石炭](https://nakayama342.github.io/resources/coal/) 135、[鉄](https://nakayama342.github.io/resources/iron/) 400 | [鋼](https://nakayama342.github.io/resources/steel/) 350 | — |
+| 鉄骨（大） | 1 | 3時間 | [石炭](https://nakayama342.github.io/resources/coal/) 300、[鉄](https://nakayama342.github.io/resources/iron/) 900 | [鋼](https://nakayama342.github.io/resources/steel/) 800 | — |
+| 良質な鋼 | 1 | 7時間 | [石炭](https://nakayama342.github.io/resources/coal/) 555、[鉄](https://nakayama342.github.io/resources/iron/) 1,665 | [鋼](https://nakayama342.github.io/resources/steel/) 1,460 | — |
+| 大量の鉄骨 | 1 | 13時間 | [石炭](https://nakayama342.github.io/resources/coal/) 885、[鉄](https://nakayama342.github.io/resources/iron/) 2,665 | [鋼](https://nakayama342.github.io/resources/steel/) 2,365 | — |
+| 近未来集合住宅 | 1 | 20時間 | [石炭](https://nakayama342.github.io/resources/coal/) 1,000、[鉄](https://nakayama342.github.io/resources/iron/) 3,000 | [鋼](https://nakayama342.github.io/resources/steel/) 2,625 | — |
 
 ミッションの最中だけ作れる品物：金属補修キット、装甲継ぎ当てセット

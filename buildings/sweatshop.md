@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv24以上。ミッション：[製材所の運営](https://nakayama342.github.io/missions/594/)を完了 |
-| 建設費用 | コンクリ 3,325、ゴールド 27,500、木材 2,500 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 3,325、[ゴールド](https://nakayama342.github.io/resources/gold/) 27,500、[木材](https://nakayama342.github.io/resources/lumber/) 2,500 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 安全靴 | 1 | 2時間 | ゴールド 135 | ゴールド 335 | 85 |
-| 厚手の手袋 | 2 | 4時間 | ゴールド 250 | ゴールド 630 | 160 |
-| チクチクする作業着 | 2 | 8時間 | ゴールド 400 | ゴールド 1,000 | 255 |
-| 防護服 | 2 | 18時間 | ゴールド 715 | ゴールド 1,785 | 460 |
-| ヘルメット | 2 | 1日 | ゴールド 840 | ゴールド 2,100 | 540 |
+| 安全靴 | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 135 | [ゴールド](https://nakayama342.github.io/resources/gold/) 335 | 85 |
+| 厚手の手袋 | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 250 | [ゴールド](https://nakayama342.github.io/resources/gold/) 630 | 160 |
+| チクチクする作業着 | 2 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,000 | 255 |
+| 防護服 | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 715 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,785 | 460 |
+| ヘルメット | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 840 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,100 | 540 |
 
 ミッションの最中だけ作れる品物：あったか毛布、礁賊変装キット、テント、偽装ネット、ベルベットローブ、フカフカスリッパ、即席食品、包帯、下水ダイビングスーツ、帝国の服、革のポンチョ、おかしな帽子、水兵服
 

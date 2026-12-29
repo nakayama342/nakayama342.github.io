@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv15以上。1つだけ建てられる |
-| 建設費用 | ゴールド 25,000、鉄 1,000、石 1,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 25,000、[鉄](https://nakayama342.github.io/resources/iron/) 1,000、[石](https://nakayama342.github.io/resources/stone/) 1,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -43,9 +43,9 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| グリーンストラップ・ラム酒 | 1 | 3時間 | ゴールド 125 | ゴールド 315 | 190 |
-| 緑「茶」 | 2 | 6時間 | ゴールド 215 | ゴールド 530 | 320 |
-| 追憶のウィスキー | 2 | 1日 | ゴールド 230 | ゴールド 750 | 1,200 |
+| グリーンストラップ・ラム酒 | 1 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 125 | [ゴールド](https://nakayama342.github.io/resources/gold/) 315 | 190 |
+| 緑「茶」 | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 215 | [ゴールド](https://nakayama342.github.io/resources/gold/) 530 | 320 |
+| 追憶のウィスキー | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 230 | [ゴールド](https://nakayama342.github.io/resources/gold/) 750 | 1,200 |
 
 ## 目標に出てくるミッション（3件）
 

@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[周辺調査](https://nakayama342.github.io/missions/204/)／[衛生兵！（その2）](https://nakayama342.github.io/missions/466/)／[衛生兵！（その3）](https://nakayama342.github.io/missions/467/)のどれかを完了 |
-| 建設費用 | ゴールド 60 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 60 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 3人 |
 | 大きさ | 3×3マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| キャベツ | 2 | 5分 | ゴールド 4 | ゴールド 15 | 12 |
-| アーティチョーク | 1 | 1時間 | ゴールド 55 | ゴールド 135 | 80 |
-| ケール | 2 | 6時間 | ゴールド 145 | ゴールド 355 | 215 |
-| ブッシュカン | 1 | 12時間 | ゴールド 240 | ゴールド 600 | 355 |
-| ダイコン | 2 | 1日 | ゴールド 370 | ゴールド 915 | 550 |
+| キャベツ | 2 | 5分 | [ゴールド](https://nakayama342.github.io/resources/gold/) 4 | [ゴールド](https://nakayama342.github.io/resources/gold/) 15 | 12 |
+| アーティチョーク | 1 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 55 | [ゴールド](https://nakayama342.github.io/resources/gold/) 135 | 80 |
+| ケール | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 145 | [ゴールド](https://nakayama342.github.io/resources/gold/) 355 | 215 |
+| ブッシュカン | 1 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 240 | [ゴールド](https://nakayama342.github.io/resources/gold/) 600 | 355 |
+| ダイコン | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 370 | [ゴールド](https://nakayama342.github.io/resources/gold/) 915 | 550 |
 
 ミッションの最中だけ作れる品物：アーティチョーク、マタタビ、花束、りんごの木、新鮮な野菜、ケール
 

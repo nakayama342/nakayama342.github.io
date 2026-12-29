@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv8以上 |
-| 建設費用 | ナノポッド 150 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 150 |
 | 建設時間 | 6時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 3×3マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| とうがらし | 2 | 1時間 | ゴールド 75 | ゴールド 250 | 170 |
-| ショウガ | 2 | 3時間 | ゴールド 120 | ゴールド 380 | 260 |
-| ナツメグ | 2 | 6時間 | ゴールド 200 | ゴールド 650 | 450 |
-| サフラン | 2 | 12時間 | ゴールド 330 | ゴールド 1,075 | 750 |
-| シナモン | 2 | 1日 | ゴールド 510 | ゴールド 1,650 | 1,150 |
+| とうがらし | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 75 | [ゴールド](https://nakayama342.github.io/resources/gold/) 250 | 170 |
+| ショウガ | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 120 | [ゴールド](https://nakayama342.github.io/resources/gold/) 380 | 260 |
+| ナツメグ | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 200 | [ゴールド](https://nakayama342.github.io/resources/gold/) 650 | 450 |
+| サフラン | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 330 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,075 | 750 |
+| シナモン | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 510 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,650 | 1,150 |

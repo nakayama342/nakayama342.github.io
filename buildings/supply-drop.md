@@ -16,12 +16,12 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[代表なくして](https://nakayama342.github.io/missions/408/)を完了。1つだけ建てられる。ミッションはLv1から |
-| 建設費用 | ゴールド 100 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100 |
 | 建設時間 | 3秒 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |
-| 税収（基本） | ゴールド 100、鉄 25、石 25、木 25（間隔 120） |
-| 保管できる量 | ＋勲章 100、黒ナノポッド 50、試験管 10、石炭 500、コンクリ 500、ギア 100、鉄 500、月桂樹 100、木材 500、功績 5,000、ネックレス 100、石油 500、プラズマ 100、パウダー 100、pvp_energy 60,000、ドクロ 100、sp 250,000、スター 200、鋼 500、石 500、牙 100、部品 100、木 500 |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 100、[鉄](https://nakayama342.github.io/resources/iron/) 25、[石](https://nakayama342.github.io/resources/stone/) 25、[木](https://nakayama342.github.io/resources/wood/) 25（間隔 120） |
+| 保管できる量 | ＋[勲章](https://nakayama342.github.io/resources/bars/) 100、[黒ナノポッド](https://nakayama342.github.io/resources/black-nanopods/) 50、[試験管](https://nakayama342.github.io/resources/chemical-vials/) 10、[石炭](https://nakayama342.github.io/resources/coal/) 500、[コンクリ](https://nakayama342.github.io/resources/concrete/) 500、[ギア](https://nakayama342.github.io/resources/gears/) 100、[鉄](https://nakayama342.github.io/resources/iron/) 500、[月桂樹](https://nakayama342.github.io/resources/laurels/) 100、[木材](https://nakayama342.github.io/resources/lumber/) 500、[功績](https://nakayama342.github.io/resources/merits/) 5,000、[ネックレス](https://nakayama342.github.io/resources/necklaces/) 100、[石油](https://nakayama342.github.io/resources/oil/) 500、[プラズマ](https://nakayama342.github.io/resources/plasma/) 100、[パウダー](https://nakayama342.github.io/resources/powder/) 100、pvp_energy 60,000、[ドクロ](https://nakayama342.github.io/resources/skulls/) 100、sp 250,000、[スター](https://nakayama342.github.io/resources/stars/) 200、[鋼](https://nakayama342.github.io/resources/steel/) 500、[石](https://nakayama342.github.io/resources/stone/) 500、[牙](https://nakayama342.github.io/resources/teeth/) 100、[部品](https://nakayama342.github.io/resources/widgets/) 100、[木](https://nakayama342.github.io/resources/wood/) 500 |
 
 ## 目標に出てくるミッション（1件）
 

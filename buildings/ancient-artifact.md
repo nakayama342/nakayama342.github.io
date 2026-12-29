@@ -16,10 +16,10 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | ミッション：[帝国の逆襲](https://nakayama342.github.io/missions/540/)を完了。1つだけ建てられる |
-| 建設費用 | ゴールド 3,000、石 100 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,000、[石](https://nakayama342.github.io/resources/stone/) 100 |
 | 建設時間 | 1時間 |
 | 大きさ | 4×4マス |
-| 税収（基本） | ゴールド 250（間隔 240） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 250（間隔 240） |
 
 ## 目標に出てくるミッション（1件）
 

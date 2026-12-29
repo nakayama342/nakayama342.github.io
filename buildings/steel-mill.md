@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv21以上 |
-| 建設費用 | コンクリ 5,400、ゴールド 95,000、鉄 7,200 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 5,400、[ゴールド](https://nakayama342.github.io/resources/gold/) 95,000、[鉄](https://nakayama342.github.io/resources/iron/) 7,200 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×5マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| るつぼ鋼 | 1 | 2時間 | 石炭 100、鉄 300 | 鋼 200 | — |
-| ステンレススチール | 1 | 4時間 | 石炭 250、鉄 750 | 鋼 500 | — |
-| 工具鋼 | 1 | 8時間 | 石炭 415、鉄 1,250 | 鋼 835 | — |
-| 鍛えられた鋼 | 1 | 16時間 | 石炭 665、鉄 2,000 | 鋼 1,350 | — |
-| カーボンスチール | 1 | 1日 | 石炭 750、鉄 2,250 | 鋼 1,500 | — |
+| るつぼ鋼 | 1 | 2時間 | [石炭](https://nakayama342.github.io/resources/coal/) 100、[鉄](https://nakayama342.github.io/resources/iron/) 300 | [鋼](https://nakayama342.github.io/resources/steel/) 200 | — |
+| ステンレススチール | 1 | 4時間 | [石炭](https://nakayama342.github.io/resources/coal/) 250、[鉄](https://nakayama342.github.io/resources/iron/) 750 | [鋼](https://nakayama342.github.io/resources/steel/) 500 | — |
+| 工具鋼 | 1 | 8時間 | [石炭](https://nakayama342.github.io/resources/coal/) 415、[鉄](https://nakayama342.github.io/resources/iron/) 1,250 | [鋼](https://nakayama342.github.io/resources/steel/) 835 | — |
+| 鍛えられた鋼 | 1 | 16時間 | [石炭](https://nakayama342.github.io/resources/coal/) 665、[鉄](https://nakayama342.github.io/resources/iron/) 2,000 | [鋼](https://nakayama342.github.io/resources/steel/) 1,350 | — |
+| カーボンスチール | 1 | 1日 | [石炭](https://nakayama342.github.io/resources/coal/) 750、[鉄](https://nakayama342.github.io/resources/iron/) 2,250 | [鋼](https://nakayama342.github.io/resources/steel/) 1,500 | — |
 
 ミッションの最中だけ作れる品物：金属補修キット、装甲継ぎ当てセット

@@ -16,11 +16,11 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv9以上。ミッション：[イノシシ騒動（その５）](https://nakayama342.github.io/missions/189/)を完了 |
-| 建設費用 | ゴールド 5,000、木 350 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 5,000、[木](https://nakayama342.github.io/resources/wood/) 350 |
 | 建設時間 | 2時間 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
-| 税収（基本） | ゴールド 300・経験値160（間隔 480） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 300・経験値160（間隔 480） |
 
 ## 目標に出てくるミッション（1件）
 

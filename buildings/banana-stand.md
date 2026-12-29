@@ -16,8 +16,8 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv34以上 |
-| 建設費用 | ゴールド 260,000、木材 2,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 260,000、[木材](https://nakayama342.github.io/resources/lumber/) 2,000 |
 | 建設時間 | 6時間 |
 | 必要な作業員 | 2人 |
 | 大きさ | 2×2マス |
-| 税収（基本） | ゴールド 250・経験値500（間隔 960） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 250・経験値500（間隔 960） |

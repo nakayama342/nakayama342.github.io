@@ -17,7 +17,7 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv32以上 |
-| 建設費用 | ゴールド 15,000、石 2,000 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 15,000、[石](https://nakayama342.github.io/resources/stone/) 2,000 |
 | 大きさ | 1×1マス |
 
 ## 目標に出てくるミッション（1件）

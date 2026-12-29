@@ -16,7 +16,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv13以上 |
-| 建設費用 | ゴールド 4,500、鉄 325、木 325 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 4,500、[鉄](https://nakayama342.github.io/resources/iron/) 325、[木](https://nakayama342.github.io/resources/wood/) 325 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 1人 |
 | 大きさ | 2×2マス |

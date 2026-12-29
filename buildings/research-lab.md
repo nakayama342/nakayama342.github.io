@@ -19,7 +19,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv66以上。ミッション：[政府の資金援助はどこだ？](https://nakayama342.github.io/missions/1174/)を完了 |
-| 建設費用 | コンクリ 4,425、ゴールド 200,000、鋼 6,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 4,425、[ゴールド](https://nakayama342.github.io/resources/gold/) 200,000、[鋼](https://nakayama342.github.io/resources/steel/) 6,000 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 5×5マス |
@@ -46,11 +46,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 光る実験用ネズミ | 1 | 2時間 | ゴールド 277 | ゴールド 400 | 250 |
-| プラズマスフィア | 1 | 4時間 | ゴールド 520 | ゴールド 805 | 420 |
-| ポータル | 1 | 8時間 | ゴールド 814 | ゴールド 1,410 | 780 |
-| スーパーコライダー | 1 | 18時間 | ゴールド 1,473 | ゴールド 1,955 | 1,005 |
-| ミニブラックホール | 1 | 1日 | ゴールド 1,733 | ゴールド 3,880 | 1,510 |
+| 光る実験用ネズミ | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 277 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | 250 |
+| プラズマスフィア | 1 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 520 | [ゴールド](https://nakayama342.github.io/resources/gold/) 805 | 420 |
+| ポータル | 1 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 814 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,410 | 780 |
+| スーパーコライダー | 1 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,473 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,955 | 1,005 |
+| ミニブラックホール | 1 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,733 | [ゴールド](https://nakayama342.github.io/resources/gold/) 3,880 | 1,510 |
 
 ミッションの最中だけ作れる品物：プラズマ爆弾、チリを煮込む、ガンマアミノ酪酸、タウリン、プロカイン
 

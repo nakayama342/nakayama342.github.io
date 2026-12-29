@@ -16,5 +16,5 @@
 | --- | --- |
 | 分類 | デコレーション |
 | 建てる条件 | プレイヤーLv36以上 |
-| 建設費用 | コンクリ 50、ゴールド 5,600 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 50、[ゴールド](https://nakayama342.github.io/resources/gold/) 5,600 |
 | 大きさ | 2×2マス |

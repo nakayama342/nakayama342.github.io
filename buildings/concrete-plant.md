@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv15以上 |
-| 建設費用 | ゴールド 55,000、鉄 4,025、石 4,025 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 55,000、[鉄](https://nakayama342.github.io/resources/iron/) 4,025、[石](https://nakayama342.github.io/resources/stone/) 4,025 |
 | 建設時間 | 1日6時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 3×3マス |
@@ -46,10 +46,10 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| アスファルト | 1 | 1時間 | 石 250 | コンクリ 125 | — |
-| 吹き付けコンクリ | 1 | 3時間 | 石 500 | コンクリ 250 | — |
-| 打ち込みコンクリ | 1 | 6時間 | 石 850 | コンクリ 425 | — |
-| 高強度コンクリ | 1 | 12時間 | 石 1,350 | コンクリ 675 | — |
-| 鉄筋コンクリ | 1 | 1日 | 石 2,000 | コンクリ 1,000 | — |
+| アスファルト | 1 | 1時間 | [石](https://nakayama342.github.io/resources/stone/) 250 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 125 | — |
+| 吹き付けコンクリ | 1 | 3時間 | [石](https://nakayama342.github.io/resources/stone/) 500 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 250 | — |
+| 打ち込みコンクリ | 1 | 6時間 | [石](https://nakayama342.github.io/resources/stone/) 850 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 425 | — |
+| 高強度コンクリ | 1 | 12時間 | [石](https://nakayama342.github.io/resources/stone/) 1,350 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 675 | — |
+| 鉄筋コンクリ | 1 | 1日 | [石](https://nakayama342.github.io/resources/stone/) 2,000 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 1,000 | — |
 
 ミッションの最中だけ作れる品物：コンクリ修繕キット

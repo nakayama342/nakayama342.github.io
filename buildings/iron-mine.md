@@ -18,7 +18,7 @@
 | --- | --- |
 | 分類 | 資源 |
 | 建てる条件 | プレイヤーLv8以上 |
-| 建設費用 | ゴールド 5,500、石 1,100、木 500 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 5,500、[石](https://nakayama342.github.io/resources/stone/) 1,100、[木](https://nakayama342.github.io/resources/wood/) 500 |
 | 建設時間 | 12時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 3×3マス |

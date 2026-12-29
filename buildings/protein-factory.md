@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv13以上 |
-| 建設費用 | ナノポッド 30 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 30 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 4×4マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| どろどろすり身 | 2 | 2時間 | ゴールド 40 | ゴールド 130 | 210 |
-| べたべたがゆ | 2 | 4時間 | ゴールド 75 | ゴールド 250 | 400 |
-| じゃりじゃりがゆ | 1 | 8時間 | ゴールド 120 | ゴールド 390 | 620 |
-| どろどろがゆ | 2 | 18時間 | ゴールド 215 | ゴールド 700 | 1,130 |
-| オートミール | 2 | 1日 | ゴールド 250 | ゴールド 825 | 1,325 |
+| どろどろすり身 | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 40 | [ゴールド](https://nakayama342.github.io/resources/gold/) 130 | 210 |
+| べたべたがゆ | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 75 | [ゴールド](https://nakayama342.github.io/resources/gold/) 250 | 400 |
+| じゃりじゃりがゆ | 1 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 120 | [ゴールド](https://nakayama342.github.io/resources/gold/) 390 | 620 |
+| どろどろがゆ | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 215 | [ゴールド](https://nakayama342.github.io/resources/gold/) 700 | 1,130 |
+| オートミール | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 250 | [ゴールド](https://nakayama342.github.io/resources/gold/) 825 | 1,325 |

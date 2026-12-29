@@ -19,7 +19,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv26以上 |
-| 建設費用 | コンクリ 1,200、ゴールド 40,000、木材 3,200 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 1,200、[ゴールド](https://nakayama342.github.io/resources/gold/) 40,000、[木材](https://nakayama342.github.io/resources/lumber/) 3,200 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 3人 |
 | 大きさ | 4×4マス |
@@ -46,11 +46,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| くらげゼリー | 1 | 2時間 | ゴールド 135 | ゴールド 335 | 85 |
-| いわしの缶詰 | 1 | 4時間 | ゴールド 250 | ゴールド 630 | 160 |
-| ぶりの頭 | 1 | 8時間 | ゴールド 400 | ゴールド 1,000 | 255 |
-| カニ籠 | 1 | 18時間 | ゴールド 715 | ゴールド 1,785 | 460 |
-| ツナ缶 | 1 | 1日 | ゴールド 840 | ゴールド 2,100 | 540 |
+| くらげゼリー | 1 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 135 | [ゴールド](https://nakayama342.github.io/resources/gold/) 335 | 85 |
+| いわしの缶詰 | 1 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 250 | [ゴールド](https://nakayama342.github.io/resources/gold/) 630 | 160 |
+| ぶりの頭 | 1 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 400 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,000 | 255 |
+| カニ籠 | 1 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 715 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,785 | 460 |
+| ツナ缶 | 1 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 840 | [ゴールド](https://nakayama342.github.io/resources/gold/) 2,100 | 540 |
 
 ミッションの最中だけ作れる品物：ガラス細工、漁網、巨大魚の餌「エイミー」、釣り竿、潜水服、クレーン
 

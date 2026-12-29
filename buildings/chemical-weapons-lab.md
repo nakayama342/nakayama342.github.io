@@ -16,11 +16,11 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | ミッション：[ガスが蓄積](https://nakayama342.github.io/missions/789/)を完了。ミッションはLv41から |
-| 建設費用 | コンクリ 7,000、ゴールド 125,000、木材 5,300 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 7,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 125,000、[木材](https://nakayama342.github.io/resources/lumber/) 5,300 |
 | 建設時間 | 1日12時間 |
 | 必要な作業員 | 5人 |
 | 大きさ | 4×4マス |
-| 保管できる量 | ＋試験管 10 |
+| 保管できる量 | ＋[試験管](https://nakayama342.github.io/resources/chemical-vials/) 10 |
 
 ## 目標に出てくるミッション（1件）
 

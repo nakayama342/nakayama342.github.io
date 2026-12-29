@@ -18,12 +18,12 @@
 | --- | --- |
 | 分類 | 住宅 |
 | 建てる条件 | ミッション：[辺境の洗礼](https://nakayama342.github.io/missions/201/)／[農業地帯](https://nakayama342.github.io/missions/471/)のどれかを完了。人口の上限までに4人の空き。ミッションはLv1から |
-| 建設費用 | ゴールド 100、木 10 |
+| 建設費用 | [ゴールド](https://nakayama342.github.io/resources/gold/) 100、[木](https://nakayama342.github.io/resources/wood/) 10 |
 | 建設時間 | 3秒 |
 | 大きさ | 3×3マス |
 | 最大レベル | Lv10 |
 | 人口 | ＋4人 |
-| 税収（基本） | ゴールド 25（間隔 60） |
+| 税収（基本） | [ゴールド](https://nakayama342.github.io/resources/gold/) 25（間隔 60） |
 
 ## 施設レベル別の値とグレードアップ
 

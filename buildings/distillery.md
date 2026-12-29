@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv19以上。ミッション：[酒（その２）](https://nakayama342.github.io/missions/196/)を完了 |
-| 建設費用 | コンクリ 2,000、ゴールド 17,500、木 1,775 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 2,000、[ゴールド](https://nakayama342.github.io/resources/gold/) 17,500、[木](https://nakayama342.github.io/resources/wood/) 1,775 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 4人 |
 | 大きさ | 3×3マス |
@@ -47,11 +47,11 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 松精油 | 2 | 1時間 | ゴールド 80 | ゴールド 205 | 120 |
-| ライオットパンチ | 2 | 3時間 | ゴールド 125 | ゴールド 315 | 190 |
-| 密造酒 | 2 | 6時間 | ゴールド 215 | ゴールド 530 | 320 |
-| 粗悪酒 | 2 | 12時間 | ゴールド 355 | ゴールド 885 | 530 |
-| 原酒 | 1 | 1日 | ゴールド 545 | ゴールド 1,360 | 815 |
+| 松精油 | 2 | 1時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 80 | [ゴールド](https://nakayama342.github.io/resources/gold/) 205 | 120 |
+| ライオットパンチ | 2 | 3時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 125 | [ゴールド](https://nakayama342.github.io/resources/gold/) 315 | 190 |
+| 密造酒 | 2 | 6時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 215 | [ゴールド](https://nakayama342.github.io/resources/gold/) 530 | 320 |
+| 粗悪酒 | 2 | 12時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 355 | [ゴールド](https://nakayama342.github.io/resources/gold/) 885 | 530 |
+| 原酒 | 1 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 545 | [ゴールド](https://nakayama342.github.io/resources/gold/) 1,360 | 815 |
 
 ミッションの最中だけ作れる品物：抗生物質、ワイン、消毒液、シャンパン、シャンパン、年代物のウィスキー、化学物質B、化学物質C、ジェット燃料、エタノール、安物ウィスキーの混合酒、上質のウィスキー、パイプクリーナー
 

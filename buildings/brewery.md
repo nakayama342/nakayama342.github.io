@@ -20,7 +20,7 @@
 | --- | --- |
 | 分類 | ショップ |
 | 建てる条件 | プレイヤーLv11以上 |
-| 建設費用 | ナノポッド 25 |
+| 建設費用 | [ナノポッド](https://nakayama342.github.io/resources/nanopods/) 25 |
 | 建設時間 | 18時間 |
 | 必要な作業員 | 4人 |
 | 大きさ | 3×3マス |
@@ -47,8 +47,8 @@
 
 | 品物 | 解放Lv | 時間 | 材料・費用 | できあがるもの | 経験値 |
 | --- | --- | --- | --- | --- | --- |
-| 濁った水 | 2 | 2時間 | ゴールド 35 | ゴールド 120 | 200 |
-| 腐りかけドリンク | 2 | 4時間 | ゴールド 70 | ゴールド 225 | 365 |
-| ラプター汁 | 1 | 8時間 | ゴールド 110 | ゴールド 350 | 570 |
-| サボテンジュース | 2 | 18時間 | ゴールド 200 | ゴールド 640 | 1,030 |
-| ガンメタビール | 2 | 1日 | ゴールド 230 | ゴールド 750 | 1,200 |
+| 濁った水 | 2 | 2時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 35 | [ゴールド](https://nakayama342.github.io/resources/gold/) 120 | 200 |
+| 腐りかけドリンク | 2 | 4時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 70 | [ゴールド](https://nakayama342.github.io/resources/gold/) 225 | 365 |
+| ラプター汁 | 1 | 8時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 110 | [ゴールド](https://nakayama342.github.io/resources/gold/) 350 | 570 |
+| サボテンジュース | 2 | 18時間 | [ゴールド](https://nakayama342.github.io/resources/gold/) 200 | [ゴールド](https://nakayama342.github.io/resources/gold/) 640 | 1,030 |
+| ガンメタビール | 2 | 1日 | [ゴールド](https://nakayama342.github.io/resources/gold/) 230 | [ゴールド](https://nakayama342.github.io/resources/gold/) 750 | 1,200 |

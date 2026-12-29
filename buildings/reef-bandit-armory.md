@@ -17,7 +17,7 @@
 | --- | --- |
 | 分類 | 軍事 |
 | 建てる条件 | プレイヤーLv32以上。ミッション：非表示のミッション95を完了。1つだけ建てられる |
-| 建設費用 | コンクリ 5,400、ゴールド 85,000、鋼 5,000 |
+| 建設費用 | [コンクリ](https://nakayama342.github.io/resources/concrete/) 5,400、[ゴールド](https://nakayama342.github.io/resources/gold/) 85,000、[鋼](https://nakayama342.github.io/resources/steel/) 5,000 |
 | 建設時間 | 1日 |
 | 必要な作業員 | 1人 |
 | 大きさ | 4×4マス |
